@@ -1,0 +1,15 @@
+{
+  "tokens": {
+    "prose": 1024,
+    "code": 1024,
+    "chat": 1816
+  },
+  "attached_full_mode_identical": true,
+  "sidecar_loaded_full_mode_identical": true,
+  "fast_mode_all_experts_on_identical": true,
+  "chain_cache_path_identical": true,
+  "gather_path_all_groups": {
+    "max_abs_logit_diff": 0.007118701934814453,
+    "top1_same": 1.0
+  }
+}

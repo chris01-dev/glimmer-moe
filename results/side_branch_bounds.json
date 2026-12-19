@@ -1,0 +1,69 @@
+{
+ "drafts": 560,
+ "baseline_tokens_per_full_pass": 5.103571428571429,
+ "draft_cost": 0.151,
+ "rows": {
+  "fast 0.125, 1 side branches": {
+   "pass_cost": 0.327,
+   "tokens_per_full_pass": 5.507142857142857,
+   "fixes_first_miss": 0.15487571701720843,
+   "vs_drafter_full": 0.8403361264962865,
+   "break_even_fix_rate": null
+  },
+  "fast 0.125, 2 side branches": {
+   "pass_cost": 0.327,
+   "tokens_per_full_pass": 5.65,
+   "fixes_first_miss": 0.24282982791587,
+   "vs_drafter_full": 0.8621347289994328,
+   "break_even_fix_rate": null
+  },
+  "fast 0.125, 4 side branches": {
+   "pass_cost": 0.327,
+   "tokens_per_full_pass": 5.7196428571428575,
+   "fixes_first_miss": 0.28489483747609945,
+   "vs_drafter_full": 0.8727615477197166,
+   "break_even_fix_rate": null
+  },
+  "fast 0.125, all side branches": {
+   "pass_cost": 0.327,
+   "tokens_per_full_pass": 5.725,
+   "fixes_first_miss": 0.28680688336520077,
+   "vs_drafter_full": 0.8735789953135844,
+   "break_even_fix_rate": null
+  },
+  "fast 0.25, 1 side branches": {
+   "pass_cost": 0.425,
+   "tokens_per_full_pass": 5.582142857142857,
+   "fixes_first_miss": 0.24282982791587,
+   "vs_drafter_full": 0.7988143531559821,
+   "break_even_fix_rate": null
+  },
+  "fast 0.25, 2 side branches": {
+   "pass_cost": 0.425,
+   "tokens_per_full_pass": 5.753571428571429,
+   "fixes_first_miss": 0.3384321223709369,
+   "vs_drafter_full": 0.8233460799323654,
+   "break_even_fix_rate": null
+  },
+  "fast 0.25, 4 side branches": {
+   "pass_cost": 0.425,
+   "tokens_per_full_pass": 5.8375,
+   "fixes_first_miss": 0.37667304015296366,
+   "vs_drafter_full": 0.8353564044999697,
+   "break_even_fix_rate": null
+  },
+  "fast 0.25, all side branches": {
+   "pass_cost": 0.425,
+   "tokens_per_full_pass": 5.8375,
+   "fixes_first_miss": 0.37667304015296366,
+   "vs_drafter_full": 0.8353564044999697,
+   "break_even_fix_rate": null
+  },
+  "drafter candidates, all 16 per slot (upper bound, no fast mode)": {
+   "pass_cost": 0.0,
+   "tokens_per_full_pass": 6.678571428571429,
+   "fixes_first_miss": 0.7858508604206501,
+   "vs_drafter_full": 1.3086074177746676
+  }
+ }
+}
