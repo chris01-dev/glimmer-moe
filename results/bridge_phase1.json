@@ -1,0 +1,4889 @@
+{
+ "bridge": {
+  "meta": {
+   "keeps": [
+    "0.125",
+    "0.25"
+   ],
+   "stride": 2,
+   "chunk": 16,
+   "tokens": null,
+   "addon": "glimmer15.addon25b.safetensors",
+   "conf": true,
+   "model": "glimmer15-nvfp4",
+   "experts": "glimmer15.experts.safetensors",
+   "drafter": "glimmer15-nvfp4-assistant",
+   "dtype": "auto",
+   "walk": 16,
+   "drafter_pass_cost": 0.15139763554760904,
+   "fast_cost_sum": {
+    "0.125": 209.5178946607265,
+    "0.25": 272.0860968388575
+   },
+   "positions": 640,
+   "walk_mismatch": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "conf_source": "last_conf",
+   "fast_cost": {
+    "0.125": 0.32737171040738516,
+    "0.25": 0.4251345263107148
+   }
+  },
+  "costs": {
+   "cycle": 1.151,
+   "step": 0.41600000000000004,
+   "bridge": 0.265,
+   "draft": 0.151
+  },
+  "ks": [
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  "min_rate": 0.12,
+  "sanity": {
+   "positions": 640,
+   "complete": 560,
+   "accept": 0.8061862454754853,
+   "run_mean": 3.828125,
+   "run_mean_complete": 4.103571428571429,
+   "lead": {
+    "4": 0.3741935483870968,
+    "6": 0.22950819672131148,
+    "8": 0.17,
+    "10": 0.13220338983050847,
+    "12": 0.10689655172413794,
+    "14": 0.07894736842105263,
+    "15": 0.06491228070175438
+   },
+   "tree_mean_complete": 5.678571428571429
+  },
+  "modes": {
+   "1A": {
+    "tree": false,
+    "branch": "oracle",
+    "oracle": {
+     "rows": [
+      {
+       "k": 4,
+       "n": 540,
+       "survive": 0.3962962962962963,
+       "t2": 5.771028037383178,
+       "tail": 4.434579439252336,
+       "delta_hit": 1.3364485981308412,
+       "product": 1.3364485981308412,
+       "net_per_draft": 0.5296296296296297,
+       "base_tokens": 5.159259259259259,
+       "break_even": 1.8646844933552145,
+       "ratio": 0.964508328465996
+      },
+      {
+       "k": 6,
+       "n": 530,
+       "survive": 0.2509433962264151,
+       "t2": 6.421052631578948,
+       "tail": 4.857142857142857,
+       "delta_hit": 1.5639097744360901,
+       "product": 1.5639097744360901,
+       "net_per_draft": 0.39245283018867927,
+       "base_tokens": 5.175471698113207,
+       "break_even": 1.8705440716030362,
+       "ratio": 0.9863685400222627
+      },
+      {
+       "k": 8,
+       "n": 520,
+       "survive": 0.18653846153846154,
+       "t2": 6.484536082474227,
+       "tail": 4.43298969072165,
+       "delta_hit": 2.051546391752577,
+       "product": 2.051546391752577,
+       "net_per_draft": 0.38269230769230766,
+       "base_tokens": 5.198076923076923,
+       "break_even": 1.87871416159861,
+       "ratio": 1.0058105231410055
+      },
+      {
+       "k": 10,
+       "n": 510,
+       "survive": 0.14705882352941177,
+       "t2": 5.973333333333334,
+       "tail": 3.506666666666667,
+       "delta_hit": 2.466666666666667,
+       "product": 2.466666666666667,
+       "net_per_draft": 0.3627450980392157,
+       "base_tokens": 5.233333333333333,
+       "break_even": 1.8914567043150885,
+       "ratio": 1.0153478859295537
+      },
+      {
+       "k": 12,
+       "n": 500,
+       "survive": 0.12,
+       "t2": 5.5,
+       "tail": 2.2,
+       "delta_hit": 3.3,
+       "product": 3.3,
+       "net_per_draft": 0.396,
+       "base_tokens": 5.25,
+       "break_even": 1.89748045178106,
+       "ratio": 1.030725015583291
+      },
+      {
+       "k": 14,
+       "n": 490,
+       "survive": 0.08775510204081632,
+       "t2": 5.0,
+       "tail": 0.8372093023255814,
+       "delta_hit": 4.162790697674419,
+       "product": 4.162790697674419,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0364270382123424
+      }
+     ],
+     "wall": {
+      "k": 15,
+      "n": 480,
+      "survive": 0.075,
+      "delta_low": 4.222222222222222,
+      "delta_high": 5.055555555555555,
+      "delta_high_capped": 5.055555555555555,
+      "exact": false,
+      "base_tokens": 5.308333333333334,
+      "ratio_low": 1.0316887839424516,
+      "ratio_high": 1.0431519926529231,
+      "ratio_high_capped": 1.0431519926529231
+     },
+     "knee": {
+      "n": 490,
+      "fires": 203,
+      "hits": 203,
+      "g": 0.4142857142857143,
+      "p_hit": 1.0,
+      "delta_hit": 2.689655172413793,
+      "product": 2.689655172413793,
+      "net_per_draft": 1.1142857142857143,
+      "base_tokens": 5.271428571428571,
+      "break_even": 1.905225269951595,
+      "ratio": 1.053620235664757
+     }
+    },
+    "sweep": {
+     "gates": 481,
+     "n": 490,
+     "min_rate": 0.12,
+     "tree": false,
+     "branch": "oracle",
+     "by_product": {
+      "all": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 4.589743589743589,
+       "product": 2.9833333333333334,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0239818187298098
+      },
+      "folds": [
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.05,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "scored_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 39,
+         "hits": 20,
+         "g": 0.15918367346938775,
+         "p_hit": 0.5128205128205128,
+         "delta_hit": 4.5,
+         "product": 2.3076923076923075,
+         "net_per_draft": 0.3673469387755102,
+         "base_tokens": 5.020408163265306,
+         "break_even": 1.814500257096757,
+         "ratio": 1.0147870541038797
+        },
+        "held": {
+         "n": 245,
+         "fires": 40,
+         "hits": 22,
+         "g": 0.16326530612244897,
+         "p_hit": 0.55,
+         "delta_hit": 4.045454545454546,
+         "product": 2.2250000000000005,
+         "net_per_draft": 0.363265306122449,
+         "base_tokens": 5.522448979591837,
+         "break_even": 1.9959502828064328,
+         "ratio": 1.0063942948298474
+        }
+       },
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "scored_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 31,
+         "hits": 21,
+         "g": 0.12653061224489795,
+         "p_hit": 0.6774193548387096,
+         "delta_hit": 4.285714285714286,
+         "product": 2.9032258064516125,
+         "net_per_draft": 0.3673469387755102,
+         "base_tokens": 5.522448979591837,
+         "break_even": 1.9959502828064328,
+         "ratio": 1.0198784712373072
+        },
+        "held": {
+         "n": 245,
+         "fires": 29,
+         "hits": 18,
+         "g": 0.11836734693877551,
+         "p_hit": 0.6206896551724138,
+         "delta_hit": 4.944444444444445,
+         "product": 3.0689655172413794,
+         "net_per_draft": 0.363265306122449,
+         "base_tokens": 5.020408163265306,
+         "break_even": 1.814500257096757,
+         "ratio": 1.028363410948696
+        }
+       }
+      ],
+      "held_out": {
+       "g": 0.14081632653061224,
+       "p_hit": 0.585344827586207,
+       "delta_hit": 4.494949494949495,
+       "net_per_draft": 0.363265306122449,
+       "ratio": 1.0173788528892718,
+       "product": 2.64698275862069
+      }
+     },
+     "by_ratio": {
+      "all": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 4.589743589743589,
+       "product": 2.9833333333333334,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0239818187298098
+      },
+      "folds": [
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "scored_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 20,
+         "hits": 17,
+         "g": 0.08163265306122448,
+         "p_hit": 0.85,
+         "delta_hit": 4.470588235294118,
+         "product": 3.8,
+         "net_per_draft": 0.31020408163265306,
+         "base_tokens": 5.020408163265306,
+         "break_even": 1.814500257096757,
+         "ratio": 1.0313593210850733
+        },
+        "held": {
+         "n": 245,
+         "fires": 18,
+         "hits": 14,
+         "g": 0.07346938775510205,
+         "p_hit": 0.7777777777777778,
+         "delta_hit": 3.5714285714285716,
+         "product": 2.777777777777778,
+         "net_per_draft": 0.20408163265306123,
+         "base_tokens": 5.522448979591837,
+         "break_even": 1.9959502828064328,
+         "ratio": 1.0101322055404534
+        }
+       },
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "scored_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 31,
+         "hits": 21,
+         "g": 0.12653061224489795,
+         "p_hit": 0.6774193548387096,
+         "delta_hit": 4.285714285714286,
+         "product": 2.9032258064516125,
+         "net_per_draft": 0.3673469387755102,
+         "base_tokens": 5.522448979591837,
+         "break_even": 1.9959502828064328,
+         "ratio": 1.0198784712373072
+        },
+        "held": {
+         "n": 245,
+         "fires": 29,
+         "hits": 18,
+         "g": 0.11836734693877551,
+         "p_hit": 0.6206896551724138,
+         "delta_hit": 4.944444444444445,
+         "product": 3.0689655172413794,
+         "net_per_draft": 0.363265306122449,
+         "base_tokens": 5.020408163265306,
+         "break_even": 1.814500257096757,
+         "ratio": 1.028363410948696
+        }
+       }
+      ],
+      "held_out": {
+       "g": 0.09591836734693879,
+       "p_hit": 0.6992337164750958,
+       "delta_hit": 4.257936507936508,
+       "net_per_draft": 0.2836734693877551,
+       "ratio": 1.0192478082445748,
+       "product": 2.923371647509579
+      }
+     },
+     "frontier": [
+      {
+       "min_rate": 0.02,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 38,
+        "hits": 31,
+        "g": 0.07755102040816327,
+        "p_hit": 0.8157894736842105,
+        "delta_hit": 4.064516129032258,
+        "product": 3.3157894736842106,
+        "net_per_draft": 0.2571428571428571,
+        "base_tokens": 5.271428571428571,
+        "break_even": 1.905225269951595,
+        "ratio": 1.0201858359585116
+       }
+      },
+      {
+       "min_rate": 0.05,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 38,
+        "hits": 31,
+        "g": 0.07755102040816327,
+        "p_hit": 0.8157894736842105,
+        "delta_hit": 4.064516129032258,
+        "product": 3.3157894736842106,
+        "net_per_draft": 0.2571428571428571,
+        "base_tokens": 5.271428571428571,
+        "break_even": 1.905225269951595,
+        "ratio": 1.0201858359585116
+       }
+      },
+      {
+       "min_rate": 0.08,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 60,
+        "hits": 39,
+        "g": 0.12244897959183673,
+        "p_hit": 0.65,
+        "delta_hit": 4.589743589743589,
+        "product": 2.9833333333333334,
+        "net_per_draft": 0.3653061224489796,
+        "base_tokens": 5.271428571428571,
+        "break_even": 1.905225269951595,
+        "ratio": 1.0239818187298098
+       }
+      },
+      {
+       "min_rate": 0.12,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 60,
+        "hits": 39,
+        "g": 0.12244897959183673,
+        "p_hit": 0.65,
+        "delta_hit": 4.589743589743589,
+        "product": 2.9833333333333334,
+        "net_per_draft": 0.3653061224489796,
+        "base_tokens": 5.271428571428571,
+        "break_even": 1.905225269951595,
+        "ratio": 1.0239818187298098
+       }
+      },
+      {
+       "min_rate": 0.2,
+       "best": {
+        "gate": {
+         "family": "knee",
+         "tau": 0.1,
+         "kmin": 10,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 107,
+        "hits": 53,
+        "g": 0.21836734693877552,
+        "p_hit": 0.4953271028037383,
+        "delta_hit": 3.830188679245283,
+        "product": 1.8971962616822429,
+        "net_per_draft": 0.4142857142857143,
+        "base_tokens": 5.271428571428571,
+        "break_even": 1.905225269951595,
+        "ratio": 0.9996917304202343
+       }
+      },
+      {
+       "min_rate": 0.3,
+       "best": {
+        "gate": {
+         "family": "knee",
+         "tau": 0.1,
+         "kmin": 8,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 154,
+        "hits": 64,
+        "g": 0.3142857142857143,
+        "p_hit": 0.4155844155844156,
+        "delta_hit": 3.4375,
+        "product": 1.4285714285714286,
+        "net_per_draft": 0.4489795918367347,
+        "base_tokens": 5.271428571428571,
+        "break_even": 1.905225269951595,
+        "ratio": 0.9744804019449659
+       }
+      }
+     ],
+     "top": [
+      {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 4.589743589743589,
+       "product": 2.9833333333333334,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0239818187298098
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 4.589743589743589,
+       "product": 2.9833333333333334,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0239818187298098
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.15,
+        "kmin": 12,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 63,
+       "hits": 41,
+       "g": 0.12857142857142856,
+       "p_hit": 0.6507936507936508,
+       "delta_hit": 3.6097560975609757,
+       "product": 2.3492063492063493,
+       "net_per_draft": 0.3020408163265306,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.010347948914411
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.1,
+        "kmin": 12,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 85,
+       "hits": 47,
+       "g": 0.17346938775510204,
+       "p_hit": 0.5529411764705883,
+       "delta_hit": 4.23404255319149,
+       "product": 2.3411764705882354,
+       "net_per_draft": 0.4061224489795918,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.013499674331022
+      },
+      {
+       "gate": {
+        "family": "wall",
+        "tau": 0.05,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 79,
+       "hits": 42,
+       "g": 0.16122448979591836,
+       "p_hit": 0.5316455696202531,
+       "delta_hit": 4.261904761904762,
+       "product": 2.2658227848101262,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.010421463441514
+      }
+     ]
+    },
+    "walls": [
+     {
+      "tau": 0.1,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 4.589743589743589,
+       "product": 2.9833333333333334,
+       "net_per_draft": 0.3653061224489796,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0239818187298098
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 55,
+       "hits": 32,
+       "g": 0.11458333333333333,
+       "p_hit": 0.5818181818181818,
+       "delta_hit": 4.71875,
+       "product": 2.745454545454545,
+       "net_per_draft": 0.3145833333333333,
+       "base_tokens": 5.308333333333334,
+       "break_even": 1.9185635679119608,
+       "ratio": 1.017139115849985,
+       "delta_hit_high": 5.5,
+       "product_high": 3.1999999999999997,
+       "ratio_high": 1.0265605600501515,
+       "delta_hit_capped": 5.5,
+       "product_capped": 3.1999999999999997,
+       "ratio_capped": 1.0265605600501515
+      }
+     },
+     {
+      "tau": 0.3,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.3
+       },
+       "n": 490,
+       "fires": 28,
+       "hits": 25,
+       "g": 0.05714285714285714,
+       "p_hit": 0.8928571428571429,
+       "delta_hit": 3.48,
+       "product": 3.107142857142857,
+       "net_per_draft": 0.17755102040816326,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0127652775907576
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.3,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 23,
+       "hits": 19,
+       "g": 0.04791666666666667,
+       "p_hit": 0.8260869565217391,
+       "delta_hit": 4.0,
+       "product": 3.3043478260869565,
+       "net_per_draft": 0.15833333333333333,
+       "base_tokens": 5.308333333333334,
+       "break_even": 1.9185635679119608,
+       "ratio": 1.012296094444645,
+       "delta_hit_high": 4.631578947368421,
+       "product_high": 3.8260869565217392,
+       "ratio_high": 1.0169254973155808,
+       "delta_hit_capped": 4.631578947368421,
+       "product_capped": 3.8260869565217392,
+       "ratio_capped": 1.0169254973155808
+      }
+     },
+     {
+      "tau": 0.5,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.5
+       },
+       "n": 490,
+       "fires": 12,
+       "hits": 10,
+       "g": 0.024489795918367346,
+       "p_hit": 0.8333333333333334,
+       "delta_hit": 3.7,
+       "product": 3.0833333333333335,
+       "net_per_draft": 0.07551020408163266,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0054251886498113
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.5,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 10,
+       "hits": 7,
+       "g": 0.020833333333333332,
+       "p_hit": 0.7,
+       "delta_hit": 4.428571428571429,
+       "product": 3.1,
+       "net_per_draft": 0.06458333333333334,
+       "base_tokens": 5.308333333333334,
+       "break_even": 1.9185635679119608,
+       "ratio": 1.004602068567494,
+       "delta_hit_high": 5.285714285714286,
+       "product_high": 3.6999999999999997,
+       "ratio_high": 1.0069392583353904,
+       "delta_hit_capped": 5.285714285714286,
+       "product_capped": 3.6999999999999997,
+       "ratio_capped": 1.0069392583353904
+      }
+     },
+     {
+      "tau": 0.7,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.7
+       },
+       "n": 490,
+       "fires": 7,
+       "hits": 7,
+       "g": 0.014285714285714285,
+       "p_hit": 1.0,
+       "delta_hit": 3.857142857142857,
+       "product": 3.857142857142857,
+       "net_per_draft": 0.05510204081632653,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0052625777535775
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.7,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 5,
+       "hits": 5,
+       "g": 0.010416666666666666,
+       "p_hit": 1.0,
+       "delta_hit": 4.6,
+       "product": 4.6,
+       "net_per_draft": 0.04791666666666667,
+       "base_tokens": 5.308333333333334,
+       "break_even": 1.9185635679119608,
+       "ratio": 1.0052421097161843,
+       "delta_hit_high": 4.8,
+       "product_high": 4.8,
+       "ratio_high": 1.0056331023687384,
+       "delta_hit_capped": 4.8,
+       "product_capped": 4.8,
+       "ratio_capped": 1.0056331023687384
+      }
+     },
+     {
+      "tau": 0.9,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.9
+       },
+       "n": 490,
+       "fires": 5,
+       "hits": 5,
+       "g": 0.01020408163265306,
+       "p_hit": 1.0,
+       "delta_hit": 3.8,
+       "product": 3.8,
+       "net_per_draft": 0.03877551020408163,
+       "base_tokens": 5.271428571428571,
+       "break_even": 1.905225269951595,
+       "ratio": 1.0036543020932178
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.9,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 2,
+       "hits": 2,
+       "g": 0.004166666666666667,
+       "p_hit": 1.0,
+       "delta_hit": 6.0,
+       "product": 6.0,
+       "net_per_draft": 0.025,
+       "base_tokens": 5.308333333333334,
+       "break_even": 1.9185635679119608,
+       "ratio": 1.0031988220476038
+      }
+     }
+    ],
+    "replay": {
+     "earlier": {
+      "base": {
+       "g": 0.0,
+       "p_hit": null,
+       "delta_hit": null,
+       "product": null,
+       "policy": {
+        "kind": "bridge",
+        "tree": false,
+        "branch": "oracle",
+        "borrow": "earlier",
+        "gate": null
+       },
+       "costs": {
+        "full": 1.0,
+        "draft": 0.151,
+        "fast": 0.265
+       },
+       "tokens": 1270,
+       "full_passes": 393,
+       "fast_passes": 0,
+       "draft_passes": 393,
+       "tokens_per_full_pass": 3.231552162849873,
+       "passes_per_token": {
+        "full": 0.3094488188976378,
+        "fast": 0.0,
+        "draft": 0.3094488188976378
+       },
+       "rounds_per_full_pass": 1.0,
+       "full_accept": 0.7037331215250199,
+       "fast_accept": null,
+       "cost": 452.343,
+       "speedup": 2.807603964248369
+      },
+      "runs": [
+       {
+        "label": "best product gate [wall tau 0.10]",
+        "ratio": 1.0045280521603182,
+        "result": {
+         "g": 0.052083333333333336,
+         "p_hit": 0.55,
+         "delta_hit": 5.909090909090909,
+         "product": 3.2500000000000004,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 384,
+         "fast_passes": 20,
+         "draft_passes": 404,
+         "tokens_per_full_pass": 3.3072916666666665,
+         "passes_per_token": {
+          "full": 0.30236220472440944,
+          "fast": 0.015748031496062992,
+          "draft": 0.31811023622047246
+         },
+         "rounds_per_full_pass": 1.0520833333333333,
+         "full_accept": 0.7047244094488189,
+         "fast_accept": null,
+         "cost": 450.30400000000003,
+         "speedup": 2.820316941444002
+        }
+       },
+       {
+        "label": "best ratio gate [wall tau 0.10]",
+        "ratio": 1.0045280521603182,
+        "result": {
+         "g": 0.052083333333333336,
+         "p_hit": 0.55,
+         "delta_hit": 5.909090909090909,
+         "product": 3.2500000000000004,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 384,
+         "fast_passes": 20,
+         "draft_passes": 404,
+         "tokens_per_full_pass": 3.3072916666666665,
+         "passes_per_token": {
+          "full": 0.30236220472440944,
+          "fast": 0.015748031496062992,
+          "draft": 0.31811023622047246
+         },
+         "rounds_per_full_pass": 1.0520833333333333,
+         "full_accept": 0.7047244094488189,
+         "fast_accept": null,
+         "cost": 450.30400000000003,
+         "speedup": 2.820316941444002
+        }
+       },
+       {
+        "label": "oracle gate k = 4",
+        "ratio": 0.9849066463447826,
+        "result": {
+         "g": 0.19302949061662197,
+         "p_hit": 1.0,
+         "delta_hit": 1.6527777777777777,
+         "product": 1.6527777777777777,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 4
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 373,
+         "fast_passes": 72,
+         "draft_passes": 445,
+         "tokens_per_full_pass": 3.4048257372654156,
+         "passes_per_token": {
+          "full": 0.2937007874015748,
+          "fast": 0.05669291338582677,
+          "draft": 0.35039370078740156
+         },
+         "rounds_per_full_pass": 1.193029490616622,
+         "full_accept": 0.7173396674584323,
+         "fast_accept": null,
+         "cost": 459.275,
+         "speedup": 2.765227804692178
+        }
+       },
+       {
+        "label": "oracle gate k = 6",
+        "ratio": 1.0076631254413535,
+        "result": {
+         "g": 0.09549071618037135,
+         "p_hit": 1.0,
+         "delta_hit": 2.2777777777777777,
+         "product": 2.2777777777777777,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 6
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 377,
+         "fast_passes": 36,
+         "draft_passes": 413,
+         "tokens_per_full_pass": 3.3687002652519893,
+         "passes_per_token": {
+          "full": 0.2968503937007874,
+          "fast": 0.028346456692913385,
+          "draft": 0.3251968503937008
+         },
+         "rounds_per_full_pass": 1.0954907161803713,
+         "full_accept": 0.7119179163378059,
+         "fast_accept": null,
+         "cost": 448.903,
+         "speedup": 2.829118985616046
+        }
+       },
+       {
+        "label": "oracle gate k = 8",
+        "ratio": 1.0096896888853175,
+        "result": {
+         "g": 0.05235602094240838,
+         "p_hit": 1.0,
+         "delta_hit": 4.05,
+         "product": 4.05,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 8
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 382,
+         "fast_passes": 20,
+         "draft_passes": 402,
+         "tokens_per_full_pass": 3.324607329842932,
+         "passes_per_token": {
+          "full": 0.30078740157480316,
+          "fast": 0.015748031496062992,
+          "draft": 0.3165354330708661
+         },
+         "rounds_per_full_pass": 1.0523560209424083,
+         "full_accept": 0.7085308056872038,
+         "fast_accept": null,
+         "cost": 448.002,
+         "speedup": 2.8348087731751197
+        }
+       },
+       {
+        "label": "oracle gate k = 10",
+        "ratio": 1.0196632252828999,
+        "result": {
+         "g": 0.039473684210526314,
+         "p_hit": 1.0,
+         "delta_hit": 5.266666666666667,
+         "product": 5.266666666666667,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 10
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 380,
+         "fast_passes": 15,
+         "draft_passes": 395,
+         "tokens_per_full_pass": 3.3421052631578947,
+         "passes_per_token": {
+          "full": 0.2992125984251969,
+          "fast": 0.011811023622047244,
+          "draft": 0.3110236220472441
+         },
+         "rounds_per_full_pass": 1.0394736842105263,
+         "full_accept": 0.7089905362776026,
+         "fast_accept": null,
+         "cost": 443.62,
+         "speedup": 2.8628105135025472
+        }
+       },
+       {
+        "label": "oracle gate k = 12",
+        "ratio": 1.0172463422642204,
+        "result": {
+         "g": 0.031413612565445025,
+         "p_hit": 1.0,
+         "delta_hit": 5.5,
+         "product": 5.5,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 12
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 382,
+         "fast_passes": 12,
+         "draft_passes": 394,
+         "tokens_per_full_pass": 3.324607329842932,
+         "passes_per_token": {
+          "full": 0.30078740157480316,
+          "fast": 0.009448818897637795,
+          "draft": 0.3102362204724409
+         },
+         "rounds_per_full_pass": 1.031413612565445,
+         "full_accept": 0.706855791962175,
+         "fast_accept": null,
+         "cost": 444.67400000000004,
+         "speedup": 2.8560248631581784
+        }
+       },
+       {
+        "label": "oracle gate k = 14",
+        "ratio": 1.0129501074883553,
+        "result": {
+         "g": 0.028645833333333332,
+         "p_hit": 1.0,
+         "delta_hit": 5.909090909090909,
+         "product": 5.909090909090909,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 14
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 384,
+         "fast_passes": 11,
+         "draft_passes": 395,
+         "tokens_per_full_pass": 3.3072916666666665,
+         "passes_per_token": {
+          "full": 0.30236220472440944,
+          "fast": 0.008661417322834646,
+          "draft": 0.3110236220472441
+         },
+         "rounds_per_full_pass": 1.0286458333333333,
+         "full_accept": 0.7047244094488189,
+         "fast_accept": null,
+         "cost": 446.56,
+         "speedup": 2.843962737370118
+        }
+       },
+       {
+        "label": "oracle gate knee",
+        "ratio": 1.0410799688833448,
+        "result": {
+         "g": 0.18361581920903955,
+         "p_hit": 1.0,
+         "delta_hit": 3.076923076923077,
+         "product": 3.076923076923077,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": "knee"
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 354,
+         "fast_passes": 65,
+         "draft_passes": 419,
+         "tokens_per_full_pass": 3.5875706214689265,
+         "passes_per_token": {
+          "full": 0.27874015748031494,
+          "fast": 0.051181102362204724,
+          "draft": 0.3299212598425197
+         },
+         "rounds_per_full_pass": 1.1836158192090396,
+         "full_accept": 0.7289204097714737,
+         "fast_accept": null,
+         "cost": 434.494,
+         "speedup": 2.9229402477364474
+        }
+       }
+      ]
+     },
+     "later": {
+      "base": {
+       "g": 0.0,
+       "p_hit": null,
+       "delta_hit": null,
+       "product": null,
+       "policy": {
+        "kind": "bridge",
+        "tree": false,
+        "branch": "oracle",
+        "borrow": "later",
+        "gate": null
+       },
+       "costs": {
+        "full": 1.0,
+        "draft": 0.151,
+        "fast": 0.265
+       },
+       "tokens": 1270,
+       "full_passes": 384,
+       "fast_passes": 0,
+       "draft_passes": 384,
+       "tokens_per_full_pass": 3.3072916666666665,
+       "passes_per_token": {
+        "full": 0.30236220472440944,
+        "fast": 0.0,
+        "draft": 0.30236220472440944
+       },
+       "rounds_per_full_pass": 1.0,
+       "full_accept": 0.7047619047619048,
+       "fast_accept": null,
+       "cost": 441.984,
+       "speedup": 2.8734071821604403
+      },
+      "runs": [
+       {
+        "label": "best product gate [wall tau 0.10]",
+        "ratio": 1.0029590632658618,
+        "result": {
+         "g": 0.05053191489361702,
+         "p_hit": 0.5789473684210527,
+         "delta_hit": 6.0,
+         "product": 3.473684210526316,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 376,
+         "fast_passes": 19,
+         "draft_passes": 395,
+         "tokens_per_full_pass": 3.377659574468085,
+         "passes_per_token": {
+          "full": 0.29606299212598425,
+          "fast": 0.014960629921259842,
+          "draft": 0.3110236220472441
+         },
+         "rounds_per_full_pass": 1.050531914893617,
+         "full_accept": 0.7047244094488189,
+         "fast_accept": null,
+         "cost": 440.68,
+         "speedup": 2.881909775801035
+        }
+       },
+       {
+        "label": "best ratio gate [wall tau 0.10]",
+        "ratio": 1.0029590632658618,
+        "result": {
+         "g": 0.05053191489361702,
+         "p_hit": 0.5789473684210527,
+         "delta_hit": 6.0,
+         "product": 3.473684210526316,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 376,
+         "fast_passes": 19,
+         "draft_passes": 395,
+         "tokens_per_full_pass": 3.377659574468085,
+         "passes_per_token": {
+          "full": 0.29606299212598425,
+          "fast": 0.014960629921259842,
+          "draft": 0.3110236220472441
+         },
+         "rounds_per_full_pass": 1.050531914893617,
+         "full_accept": 0.7047244094488189,
+         "fast_accept": null,
+         "cost": 440.68,
+         "speedup": 2.881909775801035
+        }
+       },
+       {
+        "label": "oracle gate k = 4",
+        "ratio": 0.965646219860697,
+        "result": {
+         "g": 0.19086021505376344,
+         "p_hit": 1.0,
+         "delta_hit": 1.676056338028169,
+         "product": 1.676056338028169,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 4
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 372,
+         "fast_passes": 71,
+         "draft_passes": 443,
+         "tokens_per_full_pass": 3.413978494623656,
+         "passes_per_token": {
+          "full": 0.2929133858267717,
+          "fast": 0.05590551181102362,
+          "draft": 0.3488188976377953
+         },
+         "rounds_per_full_pass": 1.1908602150537635,
+         "full_accept": 0.7125890736342043,
+         "fast_accept": null,
+         "cost": 457.708,
+         "speedup": 2.7746947835738065
+        }
+       },
+       {
+        "label": "oracle gate k = 6",
+        "ratio": 0.9990303178251996,
+        "result": {
+         "g": 0.09973045822102426,
+         "p_hit": 1.0,
+         "delta_hit": 2.27027027027027,
+         "product": 2.27027027027027,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 6
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 371,
+         "fast_passes": 37,
+         "draft_passes": 408,
+         "tokens_per_full_pass": 3.4231805929919137,
+         "passes_per_token": {
+          "full": 0.2921259842519685,
+          "fast": 0.029133858267716535,
+          "draft": 0.32125984251968503
+         },
+         "rounds_per_full_pass": 1.0997304582210243,
+         "full_accept": 0.7103393843725335,
+         "fast_accept": null,
+         "cost": 442.413,
+         "speedup": 2.8706208904349557
+        }
+       },
+       {
+        "label": "oracle gate k = 8",
+        "ratio": 1.0020131672016976,
+        "result": {
+         "g": 0.05319148936170213,
+         "p_hit": 1.0,
+         "delta_hit": 4.0,
+         "product": 4.0,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 8
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 376,
+         "fast_passes": 20,
+         "draft_passes": 396,
+         "tokens_per_full_pass": 3.377659574468085,
+         "passes_per_token": {
+          "full": 0.29606299212598425,
+          "fast": 0.015748031496062992,
+          "draft": 0.31181102362204727
+         },
+         "rounds_per_full_pass": 1.053191489361702,
+         "full_accept": 0.7063930544593529,
+         "fast_accept": null,
+         "cost": 441.096,
+         "speedup": 2.879191831256688
+        }
+       },
+       {
+        "label": "oracle gate k = 10",
+        "ratio": 1.009407009009626,
+        "result": {
+         "g": 0.04,
+         "p_hit": 1.0,
+         "delta_hit": 5.0,
+         "product": 5.0,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 10
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 375,
+         "fast_passes": 15,
+         "draft_passes": 390,
+         "tokens_per_full_pass": 3.3866666666666667,
+         "passes_per_token": {
+          "full": 0.2952755905511811,
+          "fast": 0.011811023622047244,
+          "draft": 0.30708661417322836
+         },
+         "rounds_per_full_pass": 1.04,
+         "full_accept": 0.7066246056782335,
+         "fast_accept": null,
+         "cost": 437.865,
+         "speedup": 2.900437349411348
+        }
+       },
+       {
+        "label": "oracle gate k = 12",
+        "ratio": 1.0203618029199102,
+        "result": {
+         "g": 0.03225806451612903,
+         "p_hit": 1.0,
+         "delta_hit": 5.5,
+         "product": 5.5,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 12
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 372,
+         "fast_passes": 12,
+         "draft_passes": 384,
+         "tokens_per_full_pass": 3.413978494623656,
+         "passes_per_token": {
+          "full": 0.2929133858267717,
+          "fast": 0.009448818897637795,
+          "draft": 0.30236220472440944
+         },
+         "rounds_per_full_pass": 1.032258064516129,
+         "full_accept": 0.7084318360914106,
+         "fast_accept": null,
+         "cost": 433.164,
+         "speedup": 2.9319149329122456
+        }
+       },
+       {
+        "label": "oracle gate k = 14",
+        "ratio": 1.010591011359271,
+        "result": {
+         "g": 0.02925531914893617,
+         "p_hit": 1.0,
+         "delta_hit": 6.0,
+         "product": 6.0,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 14
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 376,
+         "fast_passes": 11,
+         "draft_passes": 387,
+         "tokens_per_full_pass": 3.377659574468085,
+         "passes_per_token": {
+          "full": 0.29606299212598425,
+          "fast": 0.008661417322834646,
+          "draft": 0.3047244094488189
+         },
+         "rounds_per_full_pass": 1.0292553191489362,
+         "full_accept": 0.7047244094488189,
+         "fast_accept": null,
+         "cost": 437.35200000000003,
+         "speedup": 2.903839470266513
+        }
+       },
+       {
+        "label": "oracle gate knee",
+        "ratio": 1.0226565970679697,
+        "result": {
+         "g": 0.1846590909090909,
+         "p_hit": 1.0,
+         "delta_hit": 2.9692307692307693,
+         "product": 2.9692307692307693,
+         "policy": {
+          "kind": "bridge",
+          "tree": false,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": "knee"
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 352,
+         "fast_passes": 65,
+         "draft_passes": 417,
+         "tokens_per_full_pass": 3.6079545454545454,
+         "passes_per_token": {
+          "full": 0.27716535433070866,
+          "fast": 0.051181102362204724,
+          "draft": 0.3283464566929134
+         },
+         "rounds_per_full_pass": 1.1846590909090908,
+         "full_accept": 0.7249802994483846,
+         "fast_accept": null,
+         "cost": 432.192,
+         "speedup": 2.9385088108988597
+        }
+       }
+      ]
+     }
+    },
+    "part_a": {
+     "go": 2.2,
+     "stop": 1.6,
+     "min_rate": 0.12,
+     "best_in_sample": 2.9833333333333334,
+     "best_held_out": 2.64698275862069,
+     "go_in_sample": "met",
+     "go_held_out": "met",
+     "oracle_best": [
+      4.162790697674419,
+      14,
+      0.08775510204081632
+     ],
+     "oracle_best_at_rate": [
+      3.3,
+      12,
+      0.12
+     ],
+     "oracle_knee": 2.689655172413793,
+     "oracle_ceiling": 5.055555555555555,
+     "stop_applies": false
+    }
+   },
+   "1B": {
+    "tree": true,
+    "branch": "oracle",
+    "oracle": {
+     "rows": [
+      {
+       "k": 4,
+       "n": 540,
+       "survive": 0.6055555555555555,
+       "t2": 6.287461773700306,
+       "tail": 4.08868501529052,
+       "delta_hit": 2.198776758409786,
+       "product": 2.198776758409786,
+       "net_per_draft": 1.3314814814814815,
+       "base_tokens": 6.720370370370371,
+       "break_even": 2.4289088393345564,
+       "ratio": 0.9829869132012011
+      },
+      {
+       "k": 6,
+       "n": 530,
+       "survive": 0.37358490566037733,
+       "t2": 7.02020202020202,
+       "tail": 4.393939393939394,
+       "delta_hit": 2.6262626262626263,
+       "product": 2.6262626262626263,
+       "net_per_draft": 0.9811320754716981,
+       "base_tokens": 6.741509433962264,
+       "break_even": 2.4365490221792374,
+       "ratio": 1.0092624534243895
+      },
+      {
+       "k": 8,
+       "n": 520,
+       "survive": 0.24423076923076922,
+       "t2": 7.574803149606299,
+       "tail": 4.488188976377953,
+       "delta_hit": 3.0866141732283463,
+       "product": 3.0866141732283463,
+       "net_per_draft": 0.7538461538461538,
+       "base_tokens": 6.767307692307693,
+       "break_even": 2.445873153779323,
+       "ratio": 1.0212485793119508
+      },
+      {
+       "k": 10,
+       "n": 510,
+       "survive": 0.19411764705882353,
+       "t2": 7.242424242424242,
+       "tail": 3.5353535353535355,
+       "delta_hit": 3.707070707070707,
+       "product": 3.707070707070707,
+       "net_per_draft": 0.7196078431372549,
+       "base_tokens": 6.815686274509804,
+       "break_even": 2.4633583754961585,
+       "ratio": 1.0330999305796678
+      },
+      {
+       "k": 12,
+       "n": 500,
+       "survive": 0.154,
+       "t2": 6.545454545454546,
+       "tail": 2.3376623376623376,
+       "delta_hit": 4.207792207792208,
+       "product": 4.207792207792208,
+       "net_per_draft": 0.648,
+       "base_tokens": 6.84,
+       "break_even": 2.4721459600347524,
+       "ratio": 1.0370170668073107
+      },
+      {
+       "k": 14,
+       "n": 490,
+       "survive": 0.12244897959183673,
+       "t2": 5.633333333333334,
+       "tail": 0.8166666666666667,
+       "delta_hit": 4.816666666666666,
+       "product": 4.816666666666666,
+       "net_per_draft": 0.5897959183673469,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0399861688881344
+      }
+     ],
+     "wall": {
+      "k": 15,
+      "n": 480,
+      "survive": 0.10208333333333333,
+      "delta_low": 5.0,
+      "delta_high": 5.877551020408164,
+      "delta_high_capped": 5.877551020408164,
+      "exact": false,
+      "base_tokens": 6.88125,
+      "ratio_low": 1.035953035656538,
+      "ratio_high": 1.0485082725599288,
+      "ratio_high_capped": 1.0485082725599288
+     },
+     "knee": {
+      "n": 490,
+      "fires": 306,
+      "hits": 306,
+      "g": 0.6244897959183674,
+      "p_hit": 1.0,
+      "delta_hit": 3.758169934640523,
+      "product": 3.758169934640523,
+      "net_per_draft": 2.3469387755102042,
+      "base_tokens": 6.857142857142857,
+      "break_even": 2.47834181457118,
+      "ratio": 1.0950927570740139
+     }
+    },
+    "sweep": {
+     "gates": 481,
+     "n": 490,
+     "min_rate": 0.12,
+     "tree": true,
+     "branch": "oracle",
+     "by_product": {
+      "all": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 52,
+       "g": 0.12244897959183673,
+       "p_hit": 0.8666666666666667,
+       "delta_hit": 5.1923076923076925,
+       "product": 4.5,
+       "net_per_draft": 0.5510204081632653,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0345710586637236
+      },
+      "folds": [
+       {
+        "gate": {
+         "family": "knee",
+         "tau": 0.15,
+         "kmin": 12,
+         "tail": null
+        },
+        "tuned_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "scored_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 33,
+         "hits": 27,
+         "g": 0.1346938775510204,
+         "p_hit": 0.8181818181818182,
+         "delta_hit": 4.888888888888889,
+         "product": 4.000000000000001,
+         "net_per_draft": 0.5387755102040817,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.0318083347726257
+        },
+        "held": {
+         "n": 245,
+         "fires": 30,
+         "hits": 29,
+         "g": 0.12244897959183673,
+         "p_hit": 0.9666666666666667,
+         "delta_hit": 3.9655172413793105,
+         "product": 3.8333333333333335,
+         "net_per_draft": 0.46938775510204084,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.020512834188015
+        }
+       },
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "scored_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 31,
+         "hits": 28,
+         "g": 0.12653061224489795,
+         "p_hit": 0.9032258064516129,
+         "delta_hit": 4.75,
+         "product": 4.290322580645161,
+         "net_per_draft": 0.5428571428571428,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0289034943558242
+        },
+        "held": {
+         "n": 245,
+         "fires": 29,
+         "hits": 24,
+         "g": 0.11836734693877551,
+         "p_hit": 0.8275862068965517,
+         "delta_hit": 5.708333333333333,
+         "product": 4.724137931034482,
+         "net_per_draft": 0.5591836734693878,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.0406270896059933
+        }
+       }
+      ],
+      "held_out": {
+       "g": 0.12040816326530612,
+       "p_hit": 0.8971264367816092,
+       "delta_hit": 4.836925287356322,
+       "net_per_draft": 0.5142857142857143,
+       "ratio": 1.0305699618970041,
+       "product": 4.278735632183908
+      }
+     },
+     "by_ratio": {
+      "all": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 52,
+       "g": 0.12244897959183673,
+       "p_hit": 0.8666666666666667,
+       "delta_hit": 5.1923076923076925,
+       "product": 4.5,
+       "net_per_draft": 0.5510204081632653,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0345710586637236
+      },
+      "folds": [
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "scored_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 29,
+         "hits": 24,
+         "g": 0.11836734693877551,
+         "p_hit": 0.8275862068965517,
+         "delta_hit": 5.708333333333333,
+         "product": 4.724137931034482,
+         "net_per_draft": 0.5591836734693878,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.0406270896059933
+        },
+        "held": {
+         "n": 245,
+         "fires": 31,
+         "hits": 28,
+         "g": 0.12653061224489795,
+         "p_hit": 0.9032258064516129,
+         "delta_hit": 4.75,
+         "product": 4.290322580645161,
+         "net_per_draft": 0.5428571428571428,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0289034943558242
+        }
+       },
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "scored_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 31,
+         "hits": 28,
+         "g": 0.12653061224489795,
+         "p_hit": 0.9032258064516129,
+         "delta_hit": 4.75,
+         "product": 4.290322580645161,
+         "net_per_draft": 0.5428571428571428,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0289034943558242
+        },
+        "held": {
+         "n": 245,
+         "fires": 29,
+         "hits": 24,
+         "g": 0.11836734693877551,
+         "p_hit": 0.8275862068965517,
+         "delta_hit": 5.708333333333333,
+         "product": 4.724137931034482,
+         "net_per_draft": 0.5591836734693878,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.0406270896059933
+        }
+       }
+      ],
+      "held_out": {
+       "g": 0.12244897959183673,
+       "p_hit": 0.8654060066740823,
+       "delta_hit": 5.229166666666666,
+       "net_per_draft": 0.5510204081632653,
+       "ratio": 1.0347652919809087,
+       "product": 4.507230255839822
+      }
+     },
+     "frontier": [
+      {
+       "min_rate": 0.02,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.5,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 12,
+        "hits": 12,
+        "g": 0.024489795918367346,
+        "p_hit": 1.0,
+        "delta_hit": 4.75,
+        "product": 4.75,
+        "net_per_draft": 0.11632653061224489,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0080418844532868
+       }
+      },
+      {
+       "min_rate": 0.05,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 38,
+        "hits": 37,
+        "g": 0.07755102040816327,
+        "p_hit": 0.9736842105263158,
+        "delta_hit": 4.783783783783784,
+        "product": 4.657894736842106,
+        "net_per_draft": 0.36122448979591837,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0239776396262146
+       }
+      },
+      {
+       "min_rate": 0.08,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.15,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 49,
+        "hits": 46,
+        "g": 0.1,
+        "p_hit": 0.9387755102040817,
+        "delta_hit": 4.869565217391305,
+        "product": 4.571428571428572,
+        "net_per_draft": 0.45714285714285713,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0294594443512772
+       }
+      },
+      {
+       "min_rate": 0.12,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 60,
+        "hits": 52,
+        "g": 0.12244897959183673,
+        "p_hit": 0.8666666666666667,
+        "delta_hit": 5.1923076923076925,
+        "product": 4.5,
+        "net_per_draft": 0.5510204081632653,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0345710586637236
+       }
+      },
+      {
+       "min_rate": 0.2,
+       "best": {
+        "gate": {
+         "family": "knee",
+         "tau": 0.1,
+         "kmin": 10,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 107,
+        "hits": 75,
+        "g": 0.21836734693877552,
+        "p_hit": 0.7009345794392523,
+        "delta_hit": 4.72,
+        "product": 3.3084112149532707,
+        "net_per_draft": 0.7224489795918367,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.024500124896878
+       }
+      },
+      {
+       "min_rate": 0.3,
+       "best": {
+        "gate": {
+         "family": "knee",
+         "tau": 0.1,
+         "kmin": 8,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 154,
+        "hits": 89,
+        "g": 0.3142857142857143,
+        "p_hit": 0.577922077922078,
+        "delta_hit": 4.314606741573034,
+        "product": 2.4935064935064934,
+        "net_per_draft": 0.7836734693877551,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0006241501526938
+       }
+      }
+     ],
+     "top": [
+      {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 52,
+       "g": 0.12244897959183673,
+       "p_hit": 0.8666666666666667,
+       "delta_hit": 5.1923076923076925,
+       "product": 4.5,
+       "net_per_draft": 0.5510204081632653,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0345710586637236
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 52,
+       "g": 0.12244897959183673,
+       "p_hit": 0.8666666666666667,
+       "delta_hit": 5.1923076923076925,
+       "product": 4.5,
+       "net_per_draft": 0.5510204081632653,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0345710586637236
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.15,
+        "kmin": 12,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 63,
+       "hits": 56,
+       "g": 0.12857142857142856,
+       "p_hit": 0.8888888888888888,
+       "delta_hit": 4.410714285714286,
+       "product": 3.9206349206349205,
+       "net_per_draft": 0.5040816326530613,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0258421397000101
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.1,
+        "kmin": 12,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 85,
+       "hits": 65,
+       "g": 0.17346938775510204,
+       "p_hit": 0.7647058823529411,
+       "delta_hit": 4.892307692307693,
+       "product": 3.7411764705882353,
+       "net_per_draft": 0.6489795918367347,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.030061942103946
+      },
+      {
+       "gate": {
+        "family": "wall",
+        "tau": 0.05,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 79,
+       "hits": 58,
+       "g": 0.16122448979591836,
+       "p_hit": 0.7341772151898734,
+       "delta_hit": 4.948275862068965,
+       "product": 3.632911392405063,
+       "net_per_draft": 0.5857142857142857,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0256514086080235
+      }
+     ]
+    },
+    "walls": [
+     {
+      "tau": 0.1,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 52,
+       "g": 0.12244897959183673,
+       "p_hit": 0.8666666666666667,
+       "delta_hit": 5.1923076923076925,
+       "product": 4.5,
+       "net_per_draft": 0.5510204081632653,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0345710586637236
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 55,
+       "hits": 44,
+       "g": 0.11458333333333333,
+       "p_hit": 0.8,
+       "delta_hit": 5.295454545454546,
+       "product": 4.236363636363637,
+       "net_per_draft": 0.48541666666666666,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0279703252882655,
+       "delta_hit_high": 6.136363636363637,
+       "product_high": 4.90909090909091,
+       "ratio_high": 1.0387268021083067,
+       "delta_hit_capped": 6.136363636363637,
+       "product_capped": 4.90909090909091,
+       "ratio_capped": 1.0387268021083067
+      }
+     },
+     {
+      "tau": 0.3,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.3
+       },
+       "n": 490,
+       "fires": 28,
+       "hits": 28,
+       "g": 0.05714285714285714,
+       "p_hit": 1.0,
+       "delta_hit": 4.464285714285714,
+       "product": 4.464285714285714,
+       "net_per_draft": 0.25510204081632654,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0162146537117656
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.3,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 23,
+       "hits": 23,
+       "g": 0.04791666666666667,
+       "p_hit": 1.0,
+       "delta_hit": 4.913043478260869,
+       "product": 4.913043478260869,
+       "net_per_draft": 0.23541666666666666,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0166054709792613,
+       "delta_hit_high": 5.478260869565218,
+       "product_high": 5.478260869565218,
+       "ratio_high": 1.0204742857107398,
+       "delta_hit_capped": 5.478260869565218,
+       "product_capped": 5.478260869565218,
+       "ratio_capped": 1.0204742857107398
+      }
+     },
+     {
+      "tau": 0.5,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.5
+       },
+       "n": 490,
+       "fires": 12,
+       "hits": 12,
+       "g": 0.024489795918367346,
+       "p_hit": 1.0,
+       "delta_hit": 4.75,
+       "product": 4.75,
+       "net_per_draft": 0.11632653061224489,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0080418844532868
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.5,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 10,
+       "hits": 10,
+       "g": 0.020833333333333332,
+       "p_hit": 1.0,
+       "delta_hit": 5.2,
+       "product": 5.2,
+       "net_per_draft": 0.10833333333333334,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0081521959054183,
+       "delta_hit_high": 5.7,
+       "product_high": 5.7,
+       "ratio_high": 1.0096546581943981,
+       "delta_hit_capped": 5.7,
+       "product_capped": 5.7,
+       "ratio_capped": 1.0096546581943981
+      }
+     },
+     {
+      "tau": 0.7,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.7
+       },
+       "n": 490,
+       "fires": 7,
+       "hits": 7,
+       "g": 0.014285714285714285,
+       "p_hit": 1.0,
+       "delta_hit": 5.0,
+       "product": 5.0,
+       "net_per_draft": 0.07142857142857142,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.005226469183974
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.7,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 5,
+       "hits": 5,
+       "g": 0.010416666666666666,
+       "p_hit": 1.0,
+       "delta_hit": 6.0,
+       "product": 6.0,
+       "net_per_draft": 0.0625,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0052978643451136,
+       "delta_hit_high": 6.2,
+       "product_high": 6.2,
+       "ratio_high": 1.005599483866369,
+       "delta_hit_capped": 6.2,
+       "product_capped": 6.2,
+       "ratio_capped": 1.005599483866369
+      }
+     },
+     {
+      "tau": 0.9,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.9
+       },
+       "n": 490,
+       "fires": 5,
+       "hits": 5,
+       "g": 0.01020408163265306,
+       "p_hit": 1.0,
+       "delta_hit": 4.6,
+       "product": 4.6,
+       "net_per_draft": 0.04693877551020408,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0031456283380737
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.9,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 2,
+       "hits": 2,
+       "g": 0.004166666666666667,
+       "p_hit": 1.0,
+       "delta_hit": 7.0,
+       "product": 7.0,
+       "net_per_draft": 0.029166666666666667,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0027285251429674
+      }
+     }
+    ],
+    "replay": {
+     "earlier": {
+      "base": {
+       "g": 0.0,
+       "p_hit": null,
+       "delta_hit": null,
+       "product": null,
+       "policy": {
+        "kind": "bridge",
+        "tree": true,
+        "branch": "oracle",
+        "borrow": "earlier",
+        "gate": null
+       },
+       "costs": {
+        "full": 1.0,
+        "draft": 0.151,
+        "fast": 0.265
+       },
+       "tokens": 1270,
+       "full_passes": 240,
+       "fast_passes": 0,
+       "draft_passes": 240,
+       "tokens_per_full_pass": 5.291666666666667,
+       "passes_per_token": {
+        "full": 0.1889763779527559,
+        "fast": 0.0,
+        "draft": 0.1889763779527559
+       },
+       "rounds_per_full_pass": 1.0,
+       "full_accept": 0.8267090620031796,
+       "fast_accept": null,
+       "cost": 276.24,
+       "speedup": 4.597451491456704
+      },
+      "runs": [
+       {
+        "label": "best product gate [wall tau 0.10]",
+        "ratio": 1.0178859631668544,
+        "result": {
+         "g": 0.06956521739130435,
+         "p_hit": 0.8125,
+         "delta_hit": 6.769230769230769,
+         "product": 5.5,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 230,
+         "fast_passes": 16,
+         "draft_passes": 246,
+         "tokens_per_full_pass": 5.521739130434782,
+         "passes_per_token": {
+          "full": 0.18110236220472442,
+          "fast": 0.012598425196850394,
+          "draft": 0.19370078740157481
+         },
+         "rounds_per_full_pass": 1.0695652173913044,
+         "full_accept": 0.8267716535433071,
+         "fast_accept": null,
+         "cost": 271.386,
+         "speedup": 4.679681339494299
+        }
+       },
+       {
+        "label": "best ratio gate [wall tau 0.10]",
+        "ratio": 1.0178859631668544,
+        "result": {
+         "g": 0.06956521739130435,
+         "p_hit": 0.8125,
+         "delta_hit": 6.769230769230769,
+         "product": 5.5,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 230,
+         "fast_passes": 16,
+         "draft_passes": 246,
+         "tokens_per_full_pass": 5.521739130434782,
+         "passes_per_token": {
+          "full": 0.18110236220472442,
+          "fast": 0.012598425196850394,
+          "draft": 0.19370078740157481
+         },
+         "rounds_per_full_pass": 1.0695652173913044,
+         "full_accept": 0.8267716535433071,
+         "fast_accept": null,
+         "cost": 271.386,
+         "speedup": 4.679681339494299
+        }
+       },
+       {
+        "label": "oracle gate k = 4",
+        "ratio": 1.0465023772090998,
+        "result": {
+         "g": 0.48717948717948717,
+         "p_hit": 1.0,
+         "delta_hit": 2.6315789473684212,
+         "product": 2.6315789473684212,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 4
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 195,
+         "fast_passes": 95,
+         "draft_passes": 290,
+         "tokens_per_full_pass": 6.512820512820513,
+         "passes_per_token": {
+          "full": 0.15354330708661418,
+          "fast": 0.07480314960629922,
+          "draft": 0.2283464566929134
+         },
+         "rounds_per_full_pass": 1.4871794871794872,
+         "full_accept": 0.8588421887390959,
+         "fast_accept": null,
+         "cost": 263.965,
+         "speedup": 4.811243914912962
+        }
+       },
+       {
+        "label": "oracle gate k = 6",
+        "ratio": 1.0366411984568966,
+        "result": {
+         "g": 0.25471698113207547,
+         "p_hit": 1.0,
+         "delta_hit": 3.2222222222222223,
+         "product": 3.2222222222222223,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 6
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 212,
+         "fast_passes": 54,
+         "draft_passes": 266,
+         "tokens_per_full_pass": 5.990566037735849,
+         "passes_per_token": {
+          "full": 0.16692913385826771,
+          "fast": 0.04251968503937008,
+          "draft": 0.2094488188976378
+         },
+         "rounds_per_full_pass": 1.2547169811320755,
+         "full_accept": 0.8433544303797469,
+         "fast_accept": null,
+         "cost": 266.476,
+         "speedup": 4.765907623951125
+        }
+       },
+       {
+        "label": "oracle gate k = 8",
+        "ratio": 1.0495281226729078,
+        "result": {
+         "g": 0.10909090909090909,
+         "p_hit": 1.0,
+         "delta_hit": 5.083333333333333,
+         "product": 5.083333333333333,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 8
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 220,
+         "fast_passes": 24,
+         "draft_passes": 244,
+         "tokens_per_full_pass": 5.7727272727272725,
+         "passes_per_token": {
+          "full": 0.1732283464566929,
+          "fast": 0.01889763779527559,
+          "draft": 0.1921259842519685
+         },
+         "rounds_per_full_pass": 1.1090909090909091,
+         "full_accept": 0.8371541501976285,
+         "fast_accept": null,
+         "cost": 263.204,
+         "speedup": 4.825154632908315
+        }
+       },
+       {
+        "label": "oracle gate k = 10",
+        "ratio": 1.0395592485549132,
+        "result": {
+         "g": 0.08482142857142858,
+         "p_hit": 1.0,
+         "delta_hit": 5.7368421052631575,
+         "product": 5.7368421052631575,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 10
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 224,
+         "fast_passes": 19,
+         "draft_passes": 243,
+         "tokens_per_full_pass": 5.669642857142857,
+         "passes_per_token": {
+          "full": 0.1763779527559055,
+          "fast": 0.014960629921259842,
+          "draft": 0.19133858267716536
+         },
+         "rounds_per_full_pass": 1.0848214285714286,
+         "full_accept": 0.8326756116811366,
+         "fast_accept": null,
+         "cost": 265.728,
+         "speedup": 4.779323217726397
+        }
+       },
+       {
+        "label": "oracle gate k = 12",
+        "ratio": 1.0370692956308236,
+        "result": {
+         "g": 0.06637168141592921,
+         "p_hit": 1.0,
+         "delta_hit": 6.266666666666667,
+         "product": 6.266666666666667,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 12
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 226,
+         "fast_passes": 15,
+         "draft_passes": 241,
+         "tokens_per_full_pass": 5.619469026548672,
+         "passes_per_token": {
+          "full": 0.17795275590551182,
+          "fast": 0.011811023622047244,
+          "draft": 0.18976377952755905
+         },
+         "rounds_per_full_pass": 1.0663716814159292,
+         "full_accept": 0.8297872340425532,
+         "fast_accept": null,
+         "cost": 266.36600000000004,
+         "speedup": 4.767875779941884
+        }
+       },
+       {
+        "label": "oracle gate k = 14",
+        "ratio": 1.0225884547897743,
+        "result": {
+         "g": 0.05652173913043478,
+         "p_hit": 1.0,
+         "delta_hit": 6.769230769230769,
+         "product": 6.769230769230769,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": 14
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 230,
+         "fast_passes": 13,
+         "draft_passes": 243,
+         "tokens_per_full_pass": 5.521739130434782,
+         "passes_per_token": {
+          "full": 0.18110236220472442,
+          "fast": 0.010236220472440945,
+          "draft": 0.19133858267716536
+         },
+         "rounds_per_full_pass": 1.0565217391304347,
+         "full_accept": 0.8267716535433071,
+         "fast_accept": null,
+         "cost": 270.138,
+         "speedup": 4.701300816619654
+        }
+       },
+       {
+        "label": "oracle gate knee",
+        "ratio": 1.1277910010247452,
+        "result": {
+         "g": 0.4861878453038674,
+         "p_hit": 1.0,
+         "delta_hit": 3.8295454545454546,
+         "product": 3.8295454545454546,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "earlier",
+          "oracle_k": "knee"
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 181,
+         "fast_passes": 88,
+         "draft_passes": 269,
+         "tokens_per_full_pass": 7.016574585635359,
+         "passes_per_token": {
+          "full": 0.14251968503937007,
+          "fast": 0.06929133858267716,
+          "draft": 0.21181102362204723
+         },
+         "rounds_per_full_pass": 1.4861878453038675,
+         "full_accept": 0.8659305993690851,
+         "fast_accept": null,
+         "cost": 244.939,
+         "speedup": 5.184964419712664
+        }
+       }
+      ]
+     },
+     "later": {
+      "base": {
+       "g": 0.0,
+       "p_hit": null,
+       "delta_hit": null,
+       "product": null,
+       "policy": {
+        "kind": "bridge",
+        "tree": true,
+        "branch": "oracle",
+        "borrow": "later",
+        "gate": null
+       },
+       "costs": {
+        "full": 1.0,
+        "draft": 0.151,
+        "fast": 0.265
+       },
+       "tokens": 1270,
+       "full_passes": 238,
+       "fast_passes": 0,
+       "draft_passes": 238,
+       "tokens_per_full_pass": 5.336134453781512,
+       "passes_per_token": {
+        "full": 0.18740157480314962,
+        "fast": 0.0,
+        "draft": 0.18740157480314962
+       },
+       "rounds_per_full_pass": 1.0,
+       "full_accept": 0.8196981731532963,
+       "fast_accept": null,
+       "cost": 273.938,
+       "speedup": 4.6360855376034
+      },
+      "runs": [
+       {
+        "label": "best product gate [wall tau 0.10]",
+        "ratio": 1.0240022129434763,
+        "result": {
+         "g": 0.06607929515418502,
+         "p_hit": 0.8,
+         "delta_hit": 6.75,
+         "product": 5.4,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 227,
+         "fast_passes": 15,
+         "draft_passes": 242,
+         "tokens_per_full_pass": 5.594713656387666,
+         "passes_per_token": {
+          "full": 0.17874015748031497,
+          "fast": 0.011811023622047244,
+          "draft": 0.19055118110236222
+         },
+         "rounds_per_full_pass": 1.066079295154185,
+         "full_accept": 0.8212598425196851,
+         "fast_accept": null,
+         "cost": 267.51700000000005,
+         "speedup": 4.747361849901127
+        }
+       },
+       {
+        "label": "best ratio gate [wall tau 0.10]",
+        "ratio": 1.0240022129434763,
+        "result": {
+         "g": 0.06607929515418502,
+         "p_hit": 0.8,
+         "delta_hit": 6.75,
+         "product": 5.4,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 227,
+         "fast_passes": 15,
+         "draft_passes": 242,
+         "tokens_per_full_pass": 5.594713656387666,
+         "passes_per_token": {
+          "full": 0.17874015748031497,
+          "fast": 0.011811023622047244,
+          "draft": 0.19055118110236222
+         },
+         "rounds_per_full_pass": 1.066079295154185,
+         "full_accept": 0.8212598425196851,
+         "fast_accept": null,
+         "cost": 267.51700000000005,
+         "speedup": 4.747361849901127
+        }
+       },
+       {
+        "label": "oracle gate k = 4",
+        "ratio": 1.017207319609066,
+        "result": {
+         "g": 0.47,
+         "p_hit": 1.0,
+         "delta_hit": 2.5531914893617023,
+         "product": 2.5531914893617023,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 4
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 200,
+         "fast_passes": 94,
+         "draft_passes": 294,
+         "tokens_per_full_pass": 6.35,
+         "passes_per_token": {
+          "full": 0.15748031496062992,
+          "fast": 0.07401574803149606,
+          "draft": 0.231496062992126
+         },
+         "rounds_per_full_pass": 1.47,
+         "full_accept": 0.8523809523809524,
+         "fast_accept": null,
+         "cost": 269.30400000000003,
+         "speedup": 4.71586014318391
+        }
+       },
+       {
+        "label": "oracle gate k = 6",
+        "ratio": 1.0414982720142345,
+        "result": {
+         "g": 0.2583732057416268,
+         "p_hit": 1.0,
+         "delta_hit": 3.185185185185185,
+         "product": 3.185185185185185,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 6
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 209,
+         "fast_passes": 54,
+         "draft_passes": 263,
+         "tokens_per_full_pass": 6.076555023923445,
+         "passes_per_token": {
+          "full": 0.16456692913385826,
+          "fast": 0.04251968503937008,
+          "draft": 0.20708661417322835
+         },
+         "rounds_per_full_pass": 1.2583732057416268,
+         "full_accept": 0.8425632911392406,
+         "fast_accept": null,
+         "cost": 263.02299999999997,
+         "speedup": 4.828475076324124
+        }
+       },
+       {
+        "label": "oracle gate k = 8",
+        "ratio": 1.0273047397968176,
+        "result": {
+         "g": 0.10762331838565023,
+         "p_hit": 1.0,
+         "delta_hit": 5.125,
+         "product": 5.125,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 8
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 223,
+         "fast_passes": 24,
+         "draft_passes": 247,
+         "tokens_per_full_pass": 5.695067264573991,
+         "passes_per_token": {
+          "full": 0.17559055118110237,
+          "fast": 0.01889763779527559,
+          "draft": 0.19448818897637796
+         },
+         "rounds_per_full_pass": 1.1076233183856503,
+         "full_accept": 0.8284584980237154,
+         "fast_accept": null,
+         "cost": 266.65700000000004,
+         "speedup": 4.762672646883449
+        }
+       },
+       {
+        "label": "oracle gate k = 10",
+        "ratio": 1.0353810043956955,
+        "result": {
+         "g": 0.08520179372197309,
+         "p_hit": 1.0,
+         "delta_hit": 5.842105263157895,
+         "product": 5.842105263157895,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 10
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 223,
+         "fast_passes": 19,
+         "draft_passes": 242,
+         "tokens_per_full_pass": 5.695067264573991,
+         "passes_per_token": {
+          "full": 0.17559055118110237,
+          "fast": 0.014960629921259842,
+          "draft": 0.19055118110236222
+         },
+         "rounds_per_full_pass": 1.0852017937219731,
+         "full_accept": 0.8271507498026835,
+         "fast_accept": null,
+         "cost": 264.57700000000006,
+         "speedup": 4.800114900388166
+        }
+       },
+       {
+        "label": "oracle gate k = 12",
+        "ratio": 1.0240022129434763,
+        "result": {
+         "g": 0.06607929515418502,
+         "p_hit": 1.0,
+         "delta_hit": 6.533333333333333,
+         "product": 6.533333333333333,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 12
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 227,
+         "fast_passes": 15,
+         "draft_passes": 242,
+         "tokens_per_full_pass": 5.594713656387666,
+         "passes_per_token": {
+          "full": 0.17874015748031497,
+          "fast": 0.011811023622047244,
+          "draft": 0.19055118110236222
+         },
+         "rounds_per_full_pass": 1.066079295154185,
+         "full_accept": 0.8226950354609929,
+         "fast_accept": null,
+         "cost": 267.51700000000005,
+         "speedup": 4.747361849901127
+        }
+       },
+       {
+        "label": "oracle gate k = 14",
+        "ratio": 1.0288017005359242,
+        "result": {
+         "g": 0.05286343612334802,
+         "p_hit": 1.0,
+         "delta_hit": 6.75,
+         "product": 6.75,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": 14
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 227,
+         "fast_passes": 12,
+         "draft_passes": 239,
+         "tokens_per_full_pass": 5.594713656387666,
+         "passes_per_token": {
+          "full": 0.17874015748031497,
+          "fast": 0.009448818897637795,
+          "draft": 0.18818897637795276
+         },
+         "rounds_per_full_pass": 1.052863436123348,
+         "full_accept": 0.8212598425196851,
+         "fast_accept": null,
+         "cost": 266.269,
+         "speedup": 4.769612684916382
+        }
+       },
+       {
+        "label": "oracle gate knee",
+        "ratio": 1.1079796635671268,
+        "result": {
+         "g": 0.4808743169398907,
+         "p_hit": 1.0,
+         "delta_hit": 3.75,
+         "product": 3.75,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "oracle",
+          "borrow": "later",
+          "oracle_k": "knee"
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 183,
+         "fast_passes": 88,
+         "draft_passes": 271,
+         "tokens_per_full_pass": 6.939890710382514,
+         "passes_per_token": {
+          "full": 0.14409448818897638,
+          "fast": 0.06929133858267716,
+          "draft": 0.21338582677165355
+         },
+         "rounds_per_full_pass": 1.4808743169398908,
+         "full_accept": 0.8605200945626478,
+         "fast_accept": null,
+         "cost": 247.24099999999999,
+         "speedup": 5.136688494222237
+        }
+       }
+      ]
+     }
+    },
+    "part_a": {
+     "go": 3.0,
+     "stop": 2.3,
+     "min_rate": 0.12,
+     "best_in_sample": 4.5,
+     "best_held_out": 4.278735632183908,
+     "go_in_sample": "met",
+     "go_held_out": "met",
+     "oracle_best": [
+      4.816666666666666,
+      14,
+      0.12244897959183673
+     ],
+     "oracle_best_at_rate": [
+      4.816666666666666,
+      14,
+      0.12244897959183673
+     ],
+     "oracle_knee": 3.758169934640523,
+     "oracle_ceiling": 5.877551020408164,
+     "stop_applies": false
+    }
+   },
+   "1B_greedy": {
+    "tree": true,
+    "branch": "greedy",
+    "oracle": {
+     "rows": [
+      {
+       "k": 4,
+       "n": 540,
+       "survive": 0.3962962962962963,
+       "t2": 7.336448598130841,
+       "tail": 5.4485981308411215,
+       "delta_hit": 1.8878504672897196,
+       "product": 1.8878504672897196,
+       "net_per_draft": 0.7481481481481481,
+       "base_tokens": 6.720370370370371,
+       "break_even": 2.4289088393345564,
+       "ratio": 0.9720914797973973
+      },
+      {
+       "k": 6,
+       "n": 530,
+       "survive": 0.2509433962264151,
+       "t2": 7.924812030075188,
+       "tail": 5.7368421052631575,
+       "delta_hit": 2.18796992481203,
+       "product": 2.18796992481203,
+       "net_per_draft": 0.5490566037735849,
+       "base_tokens": 6.741509433962264,
+       "break_even": 2.4365490221792374,
+       "ratio": 0.9915164223037328
+      },
+      {
+       "k": 8,
+       "n": 520,
+       "survive": 0.18653846153846154,
+       "t2": 7.721649484536083,
+       "tail": 5.061855670103093,
+       "delta_hit": 2.6597938144329896,
+       "product": 2.6597938144329896,
+       "net_per_draft": 0.49615384615384617,
+       "base_tokens": 6.767307692307693,
+       "break_even": 2.445873153779323,
+       "ratio": 1.005524207857098
+      },
+      {
+       "k": 10,
+       "n": 510,
+       "survive": 0.14705882352941177,
+       "t2": 7.426666666666667,
+       "tail": 4.026666666666666,
+       "delta_hit": 3.4,
+       "product": 3.4,
+       "net_per_draft": 0.5,
+       "base_tokens": 6.815686274509804,
+       "break_even": 2.4633583754961585,
+       "ratio": 1.0191895337831676
+      },
+      {
+       "k": 12,
+       "n": 500,
+       "survive": 0.12,
+       "t2": 6.633333333333334,
+       "tail": 2.566666666666667,
+       "delta_hit": 4.066666666666666,
+       "product": 4.066666666666666,
+       "net_per_draft": 0.488,
+       "base_tokens": 6.84,
+       "break_even": 2.4721459600347524,
+       "ratio": 1.0268112186115401
+      },
+      {
+       "k": 14,
+       "n": 490,
+       "survive": 0.08775510204081632,
+       "t2": 6.046511627906977,
+       "tail": 0.9069767441860465,
+       "delta_hit": 5.1395348837209305,
+       "product": 5.1395348837209305,
+       "net_per_draft": 0.45102040816326533,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0330099622830444
+      }
+     ],
+     "wall": {
+      "k": 15,
+      "n": 480,
+      "survive": 0.075,
+      "delta_low": 5.222222222222222,
+      "delta_high": 6.111111111111111,
+      "delta_high_capped": 6.111111111111111,
+      "exact": false,
+      "base_tokens": 6.88125,
+      "ratio_low": 1.0290243311922287,
+      "ratio_high": 1.038456808590725,
+      "ratio_high_capped": 1.038456808590725
+     },
+     "knee": {
+      "n": 490,
+      "fires": 203,
+      "hits": 203,
+      "g": 0.4142857142857143,
+      "p_hit": 1.0,
+      "delta_hit": 3.458128078817734,
+      "product": 3.458128078817734,
+      "net_per_draft": 1.4326530612244899,
+      "base_tokens": 6.857142857142857,
+      "break_even": 2.47834181457118,
+      "ratio": 1.051486225360019
+     }
+    },
+    "sweep": {
+     "gates": 481,
+     "n": 490,
+     "min_rate": 0.12,
+     "tree": true,
+     "branch": "greedy",
+     "by_product": {
+      "all": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 5.461538461538462,
+       "product": 3.5500000000000003,
+       "net_per_draft": 0.4346938775510204,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0183257279904918
+      },
+      "folds": [
+       {
+        "gate": {
+         "family": "knee",
+         "tau": 0.15,
+         "kmin": 12,
+         "tail": null
+        },
+        "tuned_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "scored_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 33,
+         "hits": 19,
+         "g": 0.1346938775510204,
+         "p_hit": 0.5757575757575758,
+         "delta_hit": 5.2631578947368425,
+         "product": 3.0303030303030307,
+         "net_per_draft": 0.40816326530612246,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.0128434486653748
+        },
+        "held": {
+         "n": 245,
+         "fires": 30,
+         "hits": 22,
+         "g": 0.12244897959183673,
+         "p_hit": 0.7333333333333333,
+         "delta_hit": 3.8181818181818183,
+         "product": 2.8,
+         "net_per_draft": 0.34285714285714286,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0035589768140447
+        }
+       },
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "scored_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 31,
+         "hits": 21,
+         "g": 0.12653061224489795,
+         "p_hit": 0.6774193548387096,
+         "delta_hit": 4.857142857142857,
+         "product": 3.2903225806451606,
+         "net_per_draft": 0.4163265306122449,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0119735536312855
+        },
+        "held": {
+         "n": 245,
+         "fires": 29,
+         "hits": 18,
+         "g": 0.11836734693877551,
+         "p_hit": 0.6206896551724138,
+         "delta_hit": 6.166666666666667,
+         "product": 3.827586206896552,
+         "net_per_draft": 0.4530612244897959,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.025130924468676
+        }
+       }
+      ],
+      "held_out": {
+       "g": 0.12040816326530612,
+       "p_hit": 0.6770114942528735,
+       "delta_hit": 4.992424242424242,
+       "net_per_draft": 0.3979591836734694,
+       "ratio": 1.0143449506413602,
+       "product": 3.313793103448276
+      }
+     },
+     "by_ratio": {
+      "all": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.2,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 38,
+       "hits": 31,
+       "g": 0.07755102040816327,
+       "p_hit": 0.8157894736842105,
+       "delta_hit": 5.129032258064516,
+       "product": 4.184210526315789,
+       "net_per_draft": 0.32448979591836735,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0187665574907123
+      },
+      "folds": [
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "scored_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 20,
+         "hits": 17,
+         "g": 0.08163265306122448,
+         "p_hit": 0.85,
+         "delta_hit": 5.764705882352941,
+         "product": 4.8999999999999995,
+         "net_per_draft": 0.4,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.0305033536202994
+        },
+        "held": {
+         "n": 245,
+         "fires": 18,
+         "hits": 14,
+         "g": 0.07346938775510205,
+         "p_hit": 0.7777777777777778,
+         "delta_hit": 4.357142857142857,
+         "product": 3.388888888888889,
+         "net_per_draft": 0.24897959183673468,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0080693039930242
+        }
+       },
+       {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "tuned_on": [
+         5,
+         6,
+         7,
+         8,
+         9
+        ],
+        "scored_on": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "tuned": {
+         "n": 245,
+         "fires": 31,
+         "hits": 21,
+         "g": 0.12653061224489795,
+         "p_hit": 0.6774193548387096,
+         "delta_hit": 4.857142857142857,
+         "product": 3.2903225806451606,
+         "net_per_draft": 0.4163265306122449,
+         "base_tokens": 7.146938775510204,
+         "break_even": 2.583081260306034,
+         "ratio": 1.0119735536312855
+        },
+        "held": {
+         "n": 245,
+         "fires": 29,
+         "hits": 18,
+         "g": 0.11836734693877551,
+         "p_hit": 0.6206896551724138,
+         "delta_hit": 6.166666666666667,
+         "product": 3.827586206896552,
+         "net_per_draft": 0.4530612244897959,
+         "base_tokens": 6.56734693877551,
+         "break_even": 2.373602368836327,
+         "ratio": 1.025130924468676
+        }
+       }
+      ],
+      "held_out": {
+       "g": 0.09591836734693879,
+       "p_hit": 0.6992337164750958,
+       "delta_hit": 5.261904761904762,
+       "net_per_draft": 0.3510204081632653,
+       "ratio": 1.01660011423085,
+       "product": 3.6082375478927204
+      }
+     },
+     "frontier": [
+      {
+       "min_rate": 0.02,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 38,
+        "hits": 31,
+        "g": 0.07755102040816327,
+        "p_hit": 0.8157894736842105,
+        "delta_hit": 5.129032258064516,
+        "product": 4.184210526315789,
+        "net_per_draft": 0.32448979591836735,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0187665574907123
+       }
+      },
+      {
+       "min_rate": 0.05,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.2,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 38,
+        "hits": 31,
+        "g": 0.07755102040816327,
+        "p_hit": 0.8157894736842105,
+        "delta_hit": 5.129032258064516,
+        "product": 4.184210526315789,
+        "net_per_draft": 0.32448979591836735,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0187665574907123
+       }
+      },
+      {
+       "min_rate": 0.08,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 60,
+        "hits": 39,
+        "g": 0.12244897959183673,
+        "p_hit": 0.65,
+        "delta_hit": 5.461538461538462,
+        "product": 3.5500000000000003,
+        "net_per_draft": 0.4346938775510204,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0183257279904918
+       }
+      },
+      {
+       "min_rate": 0.12,
+       "best": {
+        "gate": {
+         "family": "wall",
+         "tau": 0.1,
+         "kmin": 14,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 60,
+        "hits": 39,
+        "g": 0.12244897959183673,
+        "p_hit": 0.65,
+        "delta_hit": 5.461538461538462,
+        "product": 3.5500000000000003,
+        "net_per_draft": 0.4346938775510204,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 1.0183257279904918
+       }
+      },
+      {
+       "min_rate": 0.2,
+       "best": {
+        "gate": {
+         "family": "knee",
+         "tau": 0.1,
+         "kmin": 10,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 107,
+        "hits": 53,
+        "g": 0.21836734693877552,
+        "p_hit": 0.4953271028037383,
+        "delta_hit": 4.679245283018868,
+        "product": 2.317757009345794,
+        "net_per_draft": 0.5061224489795918,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 0.995260218262772
+       }
+      },
+      {
+       "min_rate": 0.3,
+       "best": {
+        "gate": {
+         "family": "knee",
+         "tau": 0.1,
+         "kmin": 8,
+         "tail": null
+        },
+        "n": 490,
+        "fires": 154,
+        "hits": 64,
+        "g": 0.3142857142857143,
+        "p_hit": 0.4155844155844156,
+        "delta_hit": 4.21875,
+        "product": 1.7532467532467533,
+        "net_per_draft": 0.5510204081632653,
+        "base_tokens": 6.857142857142857,
+        "break_even": 2.47834181457118,
+        "ratio": 0.9701564276320189
+       }
+      }
+     ],
+     "top": [
+      {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 5.461538461538462,
+       "product": 3.5500000000000003,
+       "net_per_draft": 0.4346938775510204,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0183257279904918
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.1,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 5.461538461538462,
+       "product": 3.5500000000000003,
+       "net_per_draft": 0.4346938775510204,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0183257279904918
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.15,
+        "kmin": 12,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 63,
+       "hits": 41,
+       "g": 0.12857142857142856,
+       "p_hit": 0.6507936507936508,
+       "delta_hit": 4.487804878048781,
+       "product": 2.920634920634921,
+       "net_per_draft": 0.37551020408163266,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.007924741640376
+      },
+      {
+       "gate": {
+        "family": "knee",
+        "tau": 0.1,
+        "kmin": 12,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 85,
+       "hits": 47,
+       "g": 0.17346938775510204,
+       "p_hit": 0.5529411764705883,
+       "delta_hit": 5.0638297872340425,
+       "product": 2.8000000000000003,
+       "net_per_draft": 0.4857142857142857,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0076571146519842
+      },
+      {
+       "gate": {
+        "family": "wall",
+        "tau": 0.05,
+        "kmin": 14,
+        "tail": null
+       },
+       "n": 490,
+       "fires": 79,
+       "hits": 42,
+       "g": 0.16122448979591836,
+       "p_hit": 0.5316455696202531,
+       "delta_hit": 5.238095238095238,
+       "product": 2.7848101265822782,
+       "net_per_draft": 0.4489795918367347,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0068088957545174
+      }
+     ]
+    },
+    "walls": [
+     {
+      "tau": 0.1,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1
+       },
+       "n": 490,
+       "fires": 60,
+       "hits": 39,
+       "g": 0.12244897959183673,
+       "p_hit": 0.65,
+       "delta_hit": 5.461538461538462,
+       "product": 3.5500000000000003,
+       "net_per_draft": 0.4346938775510204,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0183257279904918
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.1,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 55,
+       "hits": 32,
+       "g": 0.11458333333333333,
+       "p_hit": 0.5818181818181818,
+       "delta_hit": 5.6875,
+       "product": 3.309090909090909,
+       "net_per_draft": 0.37916666666666665,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0131438302119924,
+       "delta_hit_high": 6.5,
+       "product_high": 3.7818181818181817,
+       "ratio_high": 1.0207024355449945,
+       "delta_hit_capped": 6.5,
+       "product_capped": 3.7818181818181817,
+       "ratio_capped": 1.0207024355449945
+      }
+     },
+     {
+      "tau": 0.3,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.3
+       },
+       "n": 490,
+       "fires": 28,
+       "hits": 25,
+       "g": 0.05714285714285714,
+       "p_hit": 0.8928571428571429,
+       "delta_hit": 4.64,
+       "product": 4.142857142857142,
+       "net_per_draft": 0.23673469387755103,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0135902830135142
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.3,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 23,
+       "hits": 19,
+       "g": 0.04791666666666667,
+       "p_hit": 0.8260869565217391,
+       "delta_hit": 5.368421052631579,
+       "product": 4.434782608695652,
+       "net_per_draft": 0.2125,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0133318585141642,
+       "delta_hit_high": 5.894736842105263,
+       "product_high": 4.869565217391304,
+       "ratio_high": 1.0163078698460706,
+       "delta_hit_capped": 5.894736842105263,
+       "product_capped": 4.869565217391304,
+       "ratio_capped": 1.0163078698460706
+      }
+     },
+     {
+      "tau": 0.5,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.5
+       },
+       "n": 490,
+       "fires": 12,
+       "hits": 10,
+       "g": 0.024489795918367346,
+       "p_hit": 0.8333333333333334,
+       "delta_hit": 4.9,
+       "product": 4.083333333333334,
+       "net_per_draft": 0.1,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0056818215104637
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.5,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 10,
+       "hits": 7,
+       "g": 0.020833333333333332,
+       "p_hit": 0.7,
+       "delta_hit": 6.0,
+       "product": 4.199999999999999,
+       "net_per_draft": 0.0875,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.005147271327459,
+       "delta_hit_high": 6.571428571428571,
+       "product_high": 4.6,
+       "ratio_high": 1.0063492411586425,
+       "delta_hit_capped": 6.571428571428571,
+       "product_capped": 4.6,
+       "ratio_capped": 1.0063492411586425
+      }
+     },
+     {
+      "tau": 0.7,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.7
+       },
+       "n": 490,
+       "fires": 7,
+       "hits": 7,
+       "g": 0.014285714285714285,
+       "p_hit": 1.0,
+       "delta_hit": 5.0,
+       "product": 5.0,
+       "net_per_draft": 0.07142857142857142,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.005226469183974
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.7,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 5,
+       "hits": 5,
+       "g": 0.010416666666666666,
+       "p_hit": 1.0,
+       "delta_hit": 6.0,
+       "product": 6.0,
+       "net_per_draft": 0.0625,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0052978643451136,
+       "delta_hit_high": 6.2,
+       "product_high": 6.2,
+       "ratio_high": 1.005599483866369,
+       "delta_hit_capped": 6.2,
+       "product_capped": 6.2,
+       "ratio_capped": 1.005599483866369
+      }
+     },
+     {
+      "tau": 0.9,
+      "k14": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.9
+       },
+       "n": 490,
+       "fires": 5,
+       "hits": 5,
+       "g": 0.01020408163265306,
+       "p_hit": 1.0,
+       "delta_hit": 4.6,
+       "product": 4.6,
+       "net_per_draft": 0.04693877551020408,
+       "base_tokens": 6.857142857142857,
+       "break_even": 2.47834181457118,
+       "ratio": 1.0031456283380737
+      },
+      "k15": {
+       "gate": {
+        "family": "wall",
+        "tau": 0.9,
+        "k": 15
+       },
+       "n": 480,
+       "fires": 2,
+       "hits": 2,
+       "g": 0.004166666666666667,
+       "p_hit": 1.0,
+       "delta_hit": 7.0,
+       "product": 7.0,
+       "net_per_draft": 0.029166666666666667,
+       "base_tokens": 6.88125,
+       "break_even": 2.4870547350130323,
+       "ratio": 1.0027285251429674
+      }
+     }
+    ],
+    "replay": {
+     "earlier": {
+      "base": {
+       "g": 0.0,
+       "p_hit": null,
+       "delta_hit": null,
+       "product": null,
+       "policy": {
+        "kind": "bridge",
+        "tree": true,
+        "branch": "greedy",
+        "borrow": "earlier",
+        "gate": null
+       },
+       "costs": {
+        "full": 1.0,
+        "draft": 0.151,
+        "fast": 0.265
+       },
+       "tokens": 1270,
+       "full_passes": 240,
+       "fast_passes": 0,
+       "draft_passes": 240,
+       "tokens_per_full_pass": 5.291666666666667,
+       "passes_per_token": {
+        "full": 0.1889763779527559,
+        "fast": 0.0,
+        "draft": 0.1889763779527559
+       },
+       "rounds_per_full_pass": 1.0,
+       "full_accept": 0.8267090620031796,
+       "fast_accept": null,
+       "cost": 276.24,
+       "speedup": 4.597451491456704
+      },
+      "runs": [
+       {
+        "label": "best product gate [wall tau 0.10]",
+        "ratio": 1.009324486276344,
+        "result": {
+         "g": 0.06896551724137931,
+         "p_hit": 0.625,
+         "delta_hit": 6.9,
+         "product": 4.3125,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 232,
+         "fast_passes": 16,
+         "draft_passes": 248,
+         "tokens_per_full_pass": 5.474137931034483,
+         "passes_per_token": {
+          "full": 0.1826771653543307,
+          "fast": 0.012598425196850394,
+          "draft": 0.1952755905511811
+         },
+         "rounds_per_full_pass": 1.0689655172413792,
+         "full_accept": 0.8264984227129337,
+         "fast_accept": null,
+         "cost": 273.688,
+         "speedup": 4.640320364794949
+        }
+       },
+       {
+        "label": "best ratio gate [wall tau 0.20]",
+        "ratio": 1.0100404396440144,
+        "result": {
+         "g": 0.042735042735042736,
+         "p_hit": 0.8,
+         "delta_hit": 6.0,
+         "product": 4.800000000000001,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "gate": {
+           "family": "wall",
+           "tau": 0.2,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 234,
+         "fast_passes": 10,
+         "draft_passes": 244,
+         "tokens_per_full_pass": 5.427350427350428,
+         "passes_per_token": {
+          "full": 0.18425196850393702,
+          "fast": 0.007874015748031496,
+          "draft": 0.1921259842519685
+         },
+         "rounds_per_full_pass": 1.0427350427350428,
+         "full_accept": 0.8262243285939969,
+         "fast_accept": null,
+         "cost": 273.49399999999997,
+         "speedup": 4.643611925672959
+        }
+       },
+       {
+        "label": "oracle gate k = 4",
+        "ratio": 0.9840971272229823,
+        "result": {
+         "g": 0.24553571428571427,
+         "p_hit": 1.0,
+         "delta_hit": 2.3454545454545452,
+         "product": 2.3454545454545452,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": 4
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 224,
+         "fast_passes": 55,
+         "draft_passes": 279,
+         "tokens_per_full_pass": 5.669642857142857,
+         "passes_per_token": {
+          "full": 0.1763779527559055,
+          "fast": 0.04330708661417323,
+          "draft": 0.21968503937007874
+         },
+         "rounds_per_full_pass": 1.2455357142857142,
+         "full_accept": 0.8358445678033307,
+         "fast_accept": null,
+         "cost": 280.704,
+         "speedup": 4.524338805289558
+        }
+       },
+       {
+        "label": "oracle gate k = 6",
+        "ratio": 1.0215938550523112,
+        "result": {
+         "g": 0.14798206278026907,
+         "p_hit": 1.0,
+         "delta_hit": 3.242424242424242,
+         "product": 3.242424242424242,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": 6
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 223,
+         "fast_passes": 33,
+         "draft_passes": 256,
+         "tokens_per_full_pass": 5.695067264573991,
+         "passes_per_token": {
+          "full": 0.17559055118110237,
+          "fast": 0.025984251968503937,
+          "draft": 0.2015748031496063
+         },
+         "rounds_per_full_pass": 1.147982062780269,
+         "full_accept": 0.8354430379746836,
+         "fast_accept": null,
+         "cost": 270.401,
+         "speedup": 4.696728192573252
+        }
+       },
+       {
+        "label": "oracle gate k = 8",
+        "ratio": 1.029777969968537,
+        "result": {
+         "g": 0.06140350877192982,
+         "p_hit": 1.0,
+         "delta_hit": 5.571428571428571,
+         "product": 5.571428571428571,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": 8
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 228,
+         "fast_passes": 14,
+         "draft_passes": 242,
+         "tokens_per_full_pass": 5.5701754385964914,
+         "passes_per_token": {
+          "full": 0.1795275590551181,
+          "fast": 0.011023622047244094,
+          "draft": 0.19055118110236222
+         },
+         "rounds_per_full_pass": 1.0614035087719298,
+         "full_accept": 0.8322784810126582,
+         "fast_accept": null,
+         "cost": 268.252,
+         "speedup": 4.734354263901108
+        }
+       },
+       {
+        "label": "oracle gate k = 10",
+        "ratio": 1.0374470929774027,
+        "result": {
+         "g": 0.05286343612334802,
+         "p_hit": 1.0,
+         "delta_hit": 6.833333333333333,
+         "product": 6.833333333333333,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": 10
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 227,
+         "fast_passes": 12,
+         "draft_passes": 239,
+         "tokens_per_full_pass": 5.594713656387666,
+         "passes_per_token": {
+          "full": 0.17874015748031497,
+          "fast": 0.009448818897637795,
+          "draft": 0.18818897637795276
+         },
+         "rounds_per_full_pass": 1.052863436123348,
+         "full_accept": 0.8309636650868878,
+         "fast_accept": null,
+         "cost": 266.269,
+         "speedup": 4.769612684916382
+        }
+       },
+       {
+        "label": "oracle gate k = 12",
+        "ratio": 1.0229557733825605,
+        "result": {
+         "g": 0.04329004329004329,
+         "p_hit": 1.0,
+         "delta_hit": 7.0,
+         "product": 7.0,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": 12
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 231,
+         "fast_passes": 10,
+         "draft_passes": 241,
+         "tokens_per_full_pass": 5.4978354978354975,
+         "passes_per_token": {
+          "full": 0.18188976377952756,
+          "fast": 0.007874015748031496,
+          "draft": 0.18976377952755905
+         },
+         "rounds_per_full_pass": 1.0432900432900434,
+         "full_accept": 0.8279400157853196,
+         "fast_accept": null,
+         "cost": 270.041,
+         "speedup": 4.702989546031899
+        }
+       },
+       {
+        "label": "oracle gate k = 14",
+        "ratio": 1.0186141184105726,
+        "result": {
+         "g": 0.04310344827586207,
+         "p_hit": 1.0,
+         "delta_hit": 6.9,
+         "product": 6.9,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": 14
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 232,
+         "fast_passes": 10,
+         "draft_passes": 242,
+         "tokens_per_full_pass": 5.474137931034483,
+         "passes_per_token": {
+          "full": 0.1826771653543307,
+          "fast": 0.007874015748031496,
+          "draft": 0.19055118110236222
+         },
+         "rounds_per_full_pass": 1.043103448275862,
+         "full_accept": 0.8264984227129337,
+         "fast_accept": null,
+         "cost": 271.192,
+         "speedup": 4.683028997905542
+        }
+       },
+       {
+        "label": "oracle gate knee",
+        "ratio": 1.0431551440267057,
+        "result": {
+         "g": 0.2358490566037736,
+         "p_hit": 1.0,
+         "delta_hit": 3.68,
+         "product": 3.68,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "earlier",
+          "oracle_k": "knee"
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 212,
+         "fast_passes": 50,
+         "draft_passes": 262,
+         "tokens_per_full_pass": 5.990566037735849,
+         "passes_per_token": {
+          "full": 0.16692913385826771,
+          "fast": 0.03937007874015748,
+          "draft": 0.2062992125984252
+         },
+         "rounds_per_full_pass": 1.2358490566037736,
+         "full_accept": 0.8399053627760252,
+         "fast_accept": null,
+         "cost": 264.812,
+         "speedup": 4.795855172726311
+        }
+       }
+      ]
+     },
+     "later": {
+      "base": {
+       "g": 0.0,
+       "p_hit": null,
+       "delta_hit": null,
+       "product": null,
+       "policy": {
+        "kind": "bridge",
+        "tree": true,
+        "branch": "greedy",
+        "borrow": "later",
+        "gate": null
+       },
+       "costs": {
+        "full": 1.0,
+        "draft": 0.151,
+        "fast": 0.265
+       },
+       "tokens": 1270,
+       "full_passes": 238,
+       "fast_passes": 0,
+       "draft_passes": 238,
+       "tokens_per_full_pass": 5.336134453781512,
+       "passes_per_token": {
+        "full": 0.18740157480314962,
+        "fast": 0.0,
+        "draft": 0.18740157480314962
+       },
+       "rounds_per_full_pass": 1.0,
+       "full_accept": 0.8196981731532963,
+       "fast_accept": null,
+       "cost": 273.938,
+       "speedup": 4.6360855376034
+      },
+      "runs": [
+       {
+        "label": "best product gate [wall tau 0.10]",
+        "ratio": 1.0152657892883745,
+        "result": {
+         "g": 0.06550218340611354,
+         "p_hit": 0.6,
+         "delta_hit": 6.888888888888889,
+         "product": 4.133333333333334,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "gate": {
+           "family": "wall",
+           "tau": 0.1,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 229,
+         "fast_passes": 15,
+         "draft_passes": 244,
+         "tokens_per_full_pass": 5.545851528384279,
+         "passes_per_token": {
+          "full": 0.18031496062992125,
+          "fast": 0.011811023622047244,
+          "draft": 0.1921259842519685
+         },
+         "rounds_per_full_pass": 1.0655021834061136,
+         "full_accept": 0.8209779179810726,
+         "fast_accept": null,
+         "cost": 269.819,
+         "speedup": 4.706859042543334
+        }
+       },
+       {
+        "label": "best ratio gate [wall tau 0.20]",
+        "ratio": 1.015996291145109,
+        "result": {
+         "g": 0.03896103896103896,
+         "p_hit": 0.7777777777777778,
+         "delta_hit": 5.857142857142857,
+         "product": 4.555555555555555,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "gate": {
+           "family": "wall",
+           "tau": 0.2,
+           "kmin": 14,
+           "tail": null
+          }
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 231,
+         "fast_passes": 9,
+         "draft_passes": 240,
+         "tokens_per_full_pass": 5.4978354978354975,
+         "passes_per_token": {
+          "full": 0.18188976377952756,
+          "fast": 0.007086614173228346,
+          "draft": 0.1889763779527559
+         },
+         "rounds_per_full_pass": 1.0389610389610389,
+         "full_accept": 0.8206951026856241,
+         "fast_accept": null,
+         "cost": 269.625,
+         "speedup": 4.710245711636532
+        }
+       },
+       {
+        "label": "oracle gate k = 4",
+        "ratio": 0.9747885404397503,
+        "result": {
+         "g": 0.23555555555555555,
+         "p_hit": 1.0,
+         "delta_hit": 2.4150943396226414,
+         "product": 2.4150943396226414,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": 4
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 225,
+         "fast_passes": 53,
+         "draft_passes": 278,
+         "tokens_per_full_pass": 5.644444444444445,
+         "passes_per_token": {
+          "full": 0.17716535433070865,
+          "fast": 0.04173228346456693,
+          "draft": 0.2188976377952756
+         },
+         "rounds_per_full_pass": 1.2355555555555555,
+         "full_accept": 0.8325396825396826,
+         "fast_accept": null,
+         "cost": 281.023,
+         "speedup": 4.519203054554253
+        }
+       },
+       {
+        "label": "oracle gate k = 6",
+        "ratio": 1.0261848749569205,
+        "result": {
+         "g": 0.15,
+         "p_hit": 1.0,
+         "delta_hit": 2.9393939393939394,
+         "product": 2.9393939393939394,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": 6
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 220,
+         "fast_passes": 33,
+         "draft_passes": 253,
+         "tokens_per_full_pass": 5.7727272727272725,
+         "passes_per_token": {
+          "full": 0.1732283464566929,
+          "fast": 0.025984251968503937,
+          "draft": 0.19921259842519684
+         },
+         "rounds_per_full_pass": 1.15,
+         "full_accept": 0.8322784810126582,
+         "fast_accept": null,
+         "cost": 266.948,
+         "speedup": 4.757480857695132
+        }
+       },
+       {
+        "label": "oracle gate k = 8",
+        "ratio": 1.0140668843331928,
+        "result": {
+         "g": 0.05652173913043478,
+         "p_hit": 1.0,
+         "delta_hit": 5.6923076923076925,
+         "product": 5.6923076923076925,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": 8
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 230,
+         "fast_passes": 13,
+         "draft_passes": 243,
+         "tokens_per_full_pass": 5.521739130434782,
+         "passes_per_token": {
+          "full": 0.18110236220472442,
+          "fast": 0.010236220472440945,
+          "draft": 0.19133858267716536
+         },
+         "rounds_per_full_pass": 1.0565217391304347,
+         "full_accept": 0.8227848101265823,
+         "fast_accept": null,
+         "cost": 270.138,
+         "speedup": 4.701300816619654
+        }
+       },
+       {
+        "label": "oracle gate k = 10",
+        "ratio": 1.0171997653227183,
+        "result": {
+         "g": 0.04782608695652174,
+         "p_hit": 1.0,
+         "delta_hit": 6.818181818181818,
+         "product": 6.818181818181818,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": 10
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 230,
+         "fast_passes": 11,
+         "draft_passes": 241,
+         "tokens_per_full_pass": 5.521739130434782,
+         "passes_per_token": {
+          "full": 0.18110236220472442,
+          "fast": 0.008661417322834646,
+          "draft": 0.18976377952755905
+         },
+         "rounds_per_full_pass": 1.0478260869565217,
+         "full_accept": 0.8229249011857708,
+         "fast_accept": null,
+         "cost": 269.30600000000004,
+         "speedup": 4.715825120866226
+        }
+       },
+       {
+        "label": "oracle gate k = 12",
+        "ratio": 1.0203520638870058,
+        "result": {
+         "g": 0.0391304347826087,
+         "p_hit": 1.0,
+         "delta_hit": 7.0,
+         "product": 7.0,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": 12
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 230,
+         "fast_passes": 9,
+         "draft_passes": 239,
+         "tokens_per_full_pass": 5.521739130434782,
+         "passes_per_token": {
+          "full": 0.18110236220472442,
+          "fast": 0.007086614173228346,
+          "draft": 0.18818897637795276
+         },
+         "rounds_per_full_pass": 1.0391304347826087,
+         "full_accept": 0.8208366219415943,
+         "fast_accept": null,
+         "cost": 268.474,
+         "speedup": 4.730439446650328
+        }
+       },
+       {
+        "label": "oracle gate k = 14",
+        "ratio": 1.024745345518343,
+        "result": {
+         "g": 0.039301310043668124,
+         "p_hit": 1.0,
+         "delta_hit": 6.888888888888889,
+         "product": 6.888888888888889,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": 14
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 229,
+         "fast_passes": 9,
+         "draft_passes": 238,
+         "tokens_per_full_pass": 5.545851528384279,
+         "passes_per_token": {
+          "full": 0.18031496062992125,
+          "fast": 0.007086614173228346,
+          "draft": 0.18740157480314962
+         },
+         "rounds_per_full_pass": 1.039301310043668,
+         "full_accept": 0.8209779179810726,
+         "fast_accept": null,
+         "cost": 267.323,
+         "speedup": 4.750807076083989
+        }
+       },
+       {
+        "label": "oracle gate knee",
+        "ratio": 1.033217541517212,
+        "result": {
+         "g": 0.22535211267605634,
+         "p_hit": 1.0,
+         "delta_hit": 3.75,
+         "product": 3.75,
+         "policy": {
+          "kind": "bridge",
+          "tree": true,
+          "branch": "greedy",
+          "borrow": "later",
+          "oracle_k": "knee"
+         },
+         "costs": {
+          "full": 1.0,
+          "draft": 0.151,
+          "fast": 0.265
+         },
+         "tokens": 1270,
+         "full_passes": 213,
+         "fast_passes": 48,
+         "draft_passes": 261,
+         "tokens_per_full_pass": 5.962441314553991,
+         "passes_per_token": {
+          "full": 0.16771653543307086,
+          "fast": 0.03779527559055118,
+          "draft": 0.20551181102362204
+         },
+         "rounds_per_full_pass": 1.2253521126760563,
+         "full_accept": 0.8367507886435331,
+         "fast_accept": null,
+         "cost": 265.13100000000003,
+         "speedup": 4.790084901426087
+        }
+       }
+      ]
+     }
+    },
+    "part_a": {
+     "go": 3.0,
+     "stop": 2.3,
+     "min_rate": 0.12,
+     "best_in_sample": 3.5500000000000003,
+     "best_held_out": 3.313793103448276,
+     "go_in_sample": "met",
+     "go_held_out": "met",
+     "oracle_best": [
+      5.1395348837209305,
+      14,
+      0.08775510204081632
+     ],
+     "oracle_best_at_rate": [
+      4.066666666666666,
+      12,
+      0.12
+     ],
+     "oracle_knee": 3.458128078817734,
+     "oracle_ceiling": 6.111111111111111,
+     "stop_applies": false
+    }
+   }
+  }
+ }
+}
