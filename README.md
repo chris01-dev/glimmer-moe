@@ -8,6 +8,15 @@
 >
 > **Stage 4 (19 Dec 2026): with the rule relaxed to "near-lossless", Lazy-KV consensus verification ties drafter + full at best, and the MoE is not what helps.** For this stage output no longer has to be identical to plain greedy (target: 98.5 to 99.5% of tokens equal to the full model's own choice, at most 0.05 nats per token worse under the full model). In the new chain, tokens on which the drafter and fast mode agree are emitted with no full pass, and a full pass runs only when they are stuck. Measured on the real model, 20 prompts x 128 tokens: the one setting that meets the quality target reaches 3.27x plain against 3.32x for drafter + full (0.99x; 0.98x on the clock), and it gets there by running fast mode in only 20% of the cycles. The settings the trace sweep picked run at 0.88x to 0.90x and miss the quality target. With fast mode switched off and the drafter's own confidence used in its place, the same tolerance gives 1.02x at 99.7% agreement and 1.03x at 99.1% (10 prompts), better on both counts. Section 9.
 
+## At a glance
+
+| | |
+|---|---|
+| ![How the experts are made and chained](docs/figures/architecture.png) | ![Measured decode speed against plain greedy](docs/figures/decode_speed.png) |
+| ![The two bars the fast mode has to clear](docs/figures/why_it_does_not_pay.png) | ![Draft, fast check, full verify](docs/figures/chain.png) |
+
+All numbers in these figures are measured on the real model; the sections below give the full tables.
+
 ## What was tested
 
 The idea: without changing any weights, regroup each layer's feed-forward neurons into "experts" by which ones fire together, and train a tiny router that picks a few groups per token. Router on = fast mode (cheaper, slightly worse). Everything on = the normal model, bit for bit. Then chain them: a drafter guesses tokens, fast mode throws out bad guesses, the full model verifies a chunk in one pass. Output must equal normal greedy decoding, with more tokens approved per full pass.
